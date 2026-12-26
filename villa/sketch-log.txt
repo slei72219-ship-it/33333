@@ -1,0 +1,1233 @@
+Reading additional input from stdin. Close stdin to start the turn.
+2026-12-22T19:33:25.017768Z ERROR codex_models_manager::manager: failed to refresh available models: unexpected status 403 Forbidden: <html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style global>body{font-family:Arial,Helvetica,sans-serif}.container{align-items:center;display:flex;flex-direction:column;height:100%;justify-content:center;width:100%}@keyframes enlarge-appear{0%{opacity:0;transform:scale(75%) rotate(-90deg)}to{opacity:1;transform:scale(100%) rotate(0deg)}}.logo{color:#8e8ea0;padding-bottom:1.5rem}.scale-appear{animation:enlarge-appear .4s ease-out}@media (min-width:768px){.scale-appear{height:48px;width:48px}}.data:empty{display:none}.data{border-radius:5px;color:#8e8ea0;max-width:420px;text-align:center;width:100%}.data ul{list-style:none;padding:0}.blocked-icon{color:#ef4444}.message{align-items:center;display:flex;font-size:1.5rem;gap:1rem;justify-content:center}.explanation{font-size:.9rem;line-height:1.5;max-width:420px;opacity:50%;text-align:center;width:100%}.explanation a{color:#000}@media (prefers-color-scheme:dark){body{background-color:#343541;c..., url: https://chatgpt.com/backend-api/codex/models?client_version=0.179.0, cf-ray: a6e18ee3186229f1-MIA
+OpenAI Codex v0.179.0
+--------
+workdir: /home/hatch/workspace
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: xhigh
+reasoning summaries: none
+session id: 01a29f3e-8589-7c73-ad4f-2232e320035c
+--------
+user
+用 $professional-sketchup-modeling-offline 技能，复刻附件教材别墅（图 8-165 最终效果 + 匹配照片页）。先执行技能的草图确认流程：画结构草图，标主体体块与层数、悬挑屋顶板、门廊、围墙大门、主要门窗格栅、阳台栏杆、人行道/路灯/树；尺寸按人物模型估比例并写明依据，背面标注推测；组件先用素材站 CC0 的。草图保存为图片文件到 ~/workspace/su-modeling/villa/，然后停下等确认，不要建模。用中文回答。
+codex
+我会用 `professional-sketchup-modeling-offline` 技能核对两张教材图，先画带尺寸和推测标记的二维结构草图，保存后停下等你确认，不建模。
+
+建筑建模 Skill 由 ADAI 老王提供，离线版改编自 [adai-sketchup-skill-mcp](https://gitee.com/laowang2026/adai-sketchup-skill-mcp)。Copyright 2026 ADAI contributors，采用 CPAL-1.0 许可证。
+exec
+/bin/bash -lc 'pwd; ls -la; ls -la su-modeling; ls -la su-modeling/villa 2>/dev/null; cat /home/hatch/.codex/skills/professional-sketchup-modeling-offline/SKILL.md; cat /home/hatch/.codex/skills/professional-sketchup-modeling-offline/references/image-to-su-staged-template.md; fc-list :lang=zh; which convert inkscape rsvg-convert magick; ls -l tools/saie/.venv/bin/saie' in /home/hatch/workspace
+ succeeded in 44ms:
+/home/hatch/workspace
+total 100
+drwxrws--- 1 root root     1318 Dec 23 03:33 .
+drwxrws--- 1 root nogroup  1414 Dec 22 14:15 ..
+dr-xr-xr-x 2 root root       40 Dec 23 03:33 .agents
+dr-xr-xr-x 2 root root       40 Dec 23 03:33 .aws
+dr-xr-xr-x 2 root root       40 Dec 23 03:33 .codex
+drwxr-s--- 1 root nogroup    14 Oct 29 01:45 .content-migrations
+dr-xr-xr-x 2 root root       40 Dec 23 03:33 .git
+drwxrws--- 1 root nogroup  7568 Dec 23 01:56 .hatch-browser
+-rw-rw---- 1 root nogroup     0 Dec 15 00:24 .self_improvement_cleanup
+drwxrws--- 1 root nogroup 28728 Dec 23 02:15 agents
+drwxrws--- 1 root nogroup    90 Nov 21 08:40 browser_downloads
+drwxrws--- 1 root nogroup   296 Dec 19 18:27 browser_products
+drwxrws--- 1 root nogroup  2144 Dec 21 05:59 cad
+drwxrws--- 1 root nogroup   100 Oct 31 06:58 cad-practice
+-rw-rw---- 1 root nogroup  1868 Dec 17 02:50 clash-dual-chain-rules.yaml
+drwxrws--- 1 root nogroup    82 Dec 19 04:42 codex-cli
+drwxrws--- 1 root nogroup    18 Dec 19 06:57 codex-work
+drwxrws--- 1 root root      138 Oct 29 01:45 cron.d
+drwxr-s--- 1 root nogroup     0 Oct 29 01:45 custom-connectors
+drwxr-s--- 1 root nogroup   474 Dec 23 03:07 custom-skills
+-rw-rw---- 1 root nogroup 79056 Dec  8 07:24 douyin-login-qr.png
+drwxrws--- 1 root nogroup   144 Nov 26 02:21 emoji-wechat
+drwxrws--- 1 root nogroup   100 Dec 23 03:21 feature-request
+drwxrws--- 1 root nogroup    34 Oct 29 08:41 feed
+drwxrws--- 1 root nogroup   212 Dec 21 12:35 gif
+drwxrws--- 1 root nogroup    96 Dec 21 15:59 goals
+drwxrws--- 1 root nogroup  2908 Dec 19 00:00 imagine_media
+drwxrws--- 1 root nogroup     0 Dec 14 08:15 memory
+drwxrws--- 1 root nogroup   502 Dec 21 13:34 memory-brain-backups
+-rw-rw---- 2 root nogroup  2085 Dec 20 08:20 modeling-memo-2026-12-20.md
+drwxrws--- 1 root nogroup  1224 Dec 16 03:29 nodes
+drwxrws--- 1 root nogroup    10 Nov  1 20:18 objectives
+drwxrws--- 1 root nogroup    82 Oct 29 02:19 onboarding_tour
+-rw-rw---- 2 root nogroup 11766 Nov 26 02:15 openmoji-笑哭-1F602.png
+drwxrws--- 1 root nogroup   150 Dec 10 21:18 patrick-avatar
+drwxrws--- 1 root nogroup   158 Dec 10 18:19 patrick-avatar-batch
+drwxrws--- 1 root nogroup   484 Dec 10 18:03 patrick-avatars
+drwx--S--- 1 root nogroup  1530 Dec 23 03:13 proactivity
+drwxrws--- 1 root nogroup    52 Nov  4 20:15 profile-images
+drwxr-s--- 1 root root        0 Oct 29 01:45 scheduler
+drwxrws--- 1 root nogroup   144 Dec 14 08:25 self_improvement
+drwxrws--- 1 root nogroup    88 Dec 21 05:23 space-deps
+drwxrws--- 1 root nogroup   720 Dec 22 08:28 space-inspections
+drwxrws--- 1 root nogroup   172 Dec 21 13:17 space-versions
+drwxrws--- 1 root nogroup   346 Dec 21 13:17 space_data
+drwxrws--- 1 root nogroup     0 Oct 29 01:45 spaces
+drwxrws--- 1 root root      640 Dec 23 03:33 su-modeling
+drwxrws--- 1 root nogroup    32 Dec 23 03:20 system
+drwxrws--- 1 root root      138 Dec 22 07:24 system-cron.d
+drwxrws--- 1 root nogroup   812 Nov 26 02:21 tmpcheck
+drwxrws--- 1 root nogroup   220 Dec 23 02:57 tools
+drwxr-xr-x 1 root nogroup   192 Dec 21 13:04 ts-spaces
+drwx--S--- 1 root nogroup    10 Oct 29 10:56 user
+drwxrws--- 1 root nogroup   216 Dec 18 04:11 video-projects
+drwxrws--- 1 root nogroup    22 Dec  3 07:16 voice
+drwxrws--- 1 root nogroup   200 Dec  3 14:15 voices
+drwx--S--- 1 root nogroup   436 Dec 21 04:55 your_files
+drwxrws--- 1 root nogroup   454 Dec 20 09:21 yuanyi-zhanban-ref
+total 25620
+drwxrws--- 1 root root      640 Dec 23 03:33 .
+drwxrws--- 1 root root     1318 Dec 23 03:33 ..
+-rw-rw---- 1 root root   348690 Dec 23 03:07 adai-adapt-log.txt
+-rw-rw---- 1 root root     1592 Dec 23 03:07 adai-adapt-result.txt
+-rw-rw---- 1 root root   790771 Dec 22 15:57 contact-sheet-small.jpg
+-rw-rw---- 1 root root  6464114 Dec 22 15:57 contact-sheet.jpg
+-rw-rw---- 1 root root   237325 Dec 22 15:57 page-01.jpg
+-rw-rw---- 1 root root   413785 Dec 22 15:57 page-02.jpg
+-rw-rw---- 1 root root   526969 Dec 22 15:57 page-03.jpg
+-rw-rw---- 1 root root   440759 Dec 22 15:57 page-04.jpg
+-rw-rw---- 1 root root   392174 Dec 22 15:57 page-05.jpg
+-rw-rw---- 1 root root   509169 Dec 22 15:57 page-06.jpg
+-rw-rw---- 1 root root   573582 Dec 22 15:57 page-07.jpg
+-rw-rw---- 1 root root   446660 Dec 22 15:57 page-08.jpg
+-rw-rw---- 1 root root   398407 Dec 22 15:57 page-09.jpg
+-rw-rw---- 1 root root   453180 Dec 22 15:57 page-10.jpg
+-rw-rw---- 1 root root   436114 Dec 22 15:57 page-11.jpg
+-rw-rw---- 1 root root   479472 Dec 22 15:57 page-12.jpg
+-rw-rw---- 1 root root   536888 Dec 22 15:57 page-13.jpg
+-rw-rw---- 1 root root   443816 Dec 22 15:57 page-14.jpg
+-rw-rw---- 1 root root   457701 Dec 22 15:57 page-15.jpg
+-rw-rw---- 1 root root   449261 Dec 22 15:57 page-16.jpg
+-rw-rw---- 1 root root   405977 Dec 22 15:57 page-17.jpg
+drwxrws--- 1 root root       56 Dec 23 02:48 saie-test
+drwxrws--- 1 root root       62 Dec 23 03:33 villa
+-rw-rw---- 1 root root 10971226 Dec 22 15:57 室外别墅建筑照片建模考试.pdf
+total 4
+drwxrws--- 1 root root   62 Dec 23 03:33 .
+drwxrws--- 1 root root  640 Dec 23 03:33 ..
+-rw-rw---- 1 root root 2517 Dec 23 03:33 sketch-log.txt
+-rw-rw---- 1 root root    0 Dec 23 03:33 sketch-result.txt
+---
+name: professional-sketchup-modeling-offline
+description: 根据建筑照片、立面图、平面图、CAD 或文字，使用本机 SAIE 离线建模、复核和交付可编辑的 SketchUp（SKP）文件。适用于照片复建、构件分层、立面纠错和已有方案续改。先展示结构草图，用户明确确认后再建模。
+license: CPAL-1.0
+metadata:
+  author: "ADAI 老王"
+  source: "adai-sketchup-skill-mcp"
+  source-version: "0.5.39"
+  short-description: "确认结构草图后，用 SAIE 分阶段离线生成、看图纠错并回读 SKP"
+---
+
+# SketchUp 离线建筑建模
+
+**建筑建模 Skill 由 ADAI 老王提供**  
+本离线版改编自 [adai-sketchup-skill-mcp](https://gitee.com/laowang2026/adai-sketchup-skill-mcp)。原作者 ADAI 老王。Copyright 2026 ADAI contributors。保留 [CPAL-1.0 许可证](LICENSE)、[原署名](NOTICE)和[改编记录](CHANGES.md)。首次使用时向用户展示上述署名和来源，不在模型中插入广告构件。
+
+## 先画结构草图，等用户确认
+
+新建、复刻、续改和局部修改都执行以下规则。纯只读查验可直接进行。
+
+1. 逐张查看原图和图纸，阅读任务条件。已有 SKP 先离线只读回查。区分已知尺寸、推导值、假设和未知，列出影响结构的矛盾。
+2. **画出并展示结构草图**。按需要组合平面、立面、剖面或轴测示意，可用带标注的文本线图或二维矢量图。标出方向、主体与附属体、关键尺寸和标高、洞口和空隙、支承与连接、重复单元、待确认处。局改标清改动和保留边界。只有文字说明不够。
+3. 说明这是建模前的确认步骤，把关键疑问和建议取值与草图一起发给用户，请用户确认当前图，然后**停止并等待明确答复**。未答复、只补资料或只确认部分尺寸都不算认可整张图。收到修改意见，先重画、展示，再等确认。
+4. **确认前禁止编写建模代码、生成几何方案 JSON、试建或写入模型**，也不能先建模再用截图代替草图。确认后按图推进。若需改变已确认的主体结构或范围，先更新草图并重新确认。修复实现偏差时按原确认图复核。
+
+## 能力范围（本机离线环境）
+
+执行环境：Linux，无 SketchUp、无显卡。用 SAIE 离线写 SKP。开工前按此判断，超出范围的先向用户说明，不硬凑、不假装完成。
+
+能做：
+1. **建白模/主体几何**：体块、屋顶板、门廊、围墙、铺地、门窗洞口、格栅阵列、栏杆等，用 SAIE `file build` 直接写出可编辑 SKP；也可导出 STEP/STL/GLB 等。尺寸来自图纸或照片比例估算，照片无尺寸时明确标注估算与推测面（如背面）。
+2. **材质**：纯色与贴图纹理（含 UV）可写入 SKP，玻璃可设透明度。贴图来源优先 CC0 素材站（Poly Haven、ambientCG，`saie asset search/fetch`）或用户提供；写入后用 `file inspect` 回读验证，桌面版实际显示效果未验证时如实标注。
+3. **组件**：路灯、植物、家具等额外组件**先用素材站的**——`saie asset search` 在 Poly Haven/ambientCG 找 CC0 组件，`fetch` 下载后放置；素材站没有合适的，再仿建简化版（路灯杆+灯头、球/锥树等）或请用户从 SketchUp 导出原版 .skp 组件。素材站组件与原图不完全一致时在交付说明中标注。
+4. **预览检查**：`saie file view` 出斜视/正面/俯视/剖切 PNG 做看图纠错；`file info/tree/inspect` 回读验证。
+
+不能做：
+- **真实渲染**：无显卡、无 Enscape/V-Ray，只能出离线预览图；光影渲染图需用户在自己电脑上完成。
+- **遥控运行中的 SketchUp**：不能打开活动文档实时操作、不能用 Ruby 插件、不能保证桌面版重开无误（需用户打开验证）。
+- **原版组件库**：没有 SketchUp 3D Warehouse 和教材配套组件；原版组件只能用户提供。
+- **考试级精度**：照片无尺寸标注时只能比例相似，遮挡面为推测。
+
+## 六阶段建模
+
+**完整主形 → 代表构件 → 复制 → 变体 → 表皮细节 → 收尾**
+
+每个有几何变化的阶段单独出一个可回退的版本。先回读并实际看图，发现偏差就修正、复查，再进入下一阶段。没有重复或变体时标明该阶段不适用，不为凑数量添加构件。
+
+| 阶段 | 构造与通过条件 |
+|---|---|
+| 1. 完整主形 | 以同一原点和标高组织全部主体、屋盖、曲面、退台、挑出、主要开口及负空间。正侧面、俯视和相近照片视角都要能解释宽深高、轮廓转折、遮挡和高差。 |
+| 2. 代表构件 | 在真实宿主上做一个完整的标准开间、楼层或节点。用近景和剖切查洞深、框截面、落点与接缝。需拼接时试接相邻两件，确定共边归属。 |
+| 3. 复制 | 用共享定义和实例按轴网、层表或实际曲线布置，原样板只计一次。检查首、中、末、对侧及转角的数量、方向、标高与累计偏移。 |
+| 4. 变体 | 首层、退台、双层通高、特殊跨度和端部各按证据独立定义。对照相邻普通实例，确保局部改动未传给整组。 |
+| 5. 表皮细节 | 补齐重复系统之外的入口、转角、端头和顶部收口。检查虚实比例、框深、层间带、材质和透明度。共性错误回到母型修复。 |
+| 6. 收尾 | 核查整体轮廓、接口、命名、层级、朝向、贴图和可编辑范围，排除占位体、重面、误封洞和悬空。对最终交付路径重新出图和回读。 |
+
+## 用 SAIE 离线执行
+
+不启动 SketchUp 或连接活动文档。几何与材质用本地文件；组件与贴图可先从 CC0 素材站（Poly Haven、ambientCG）获取，下载后落到本地再用，并记录来源。CLI 在 `~/workspace/tools/saie/.venv/bin/saie`。也可使用 Codex 已注册的 SAIE 同名文件工具。具体输入见[离线命令与示例](references/saie-offline.md)。
+
+- **写入**。确认草图后，以毫米组织完整 JSON 方案，先用 `saie file build` 的 `--dry-run` 检查，再按版本写入新 SKP。每版包含应保留的几何。保留原件和上一版，避免覆盖用户文件。
+- **回读**。对本次实际输出运行 `saie file info` 核对单位、范围与数量，用 `saie file tree` 核查父子路径、定义和变换，再用 `saie file inspect` 检查关键宿主、实例或定义的几何、材质和边界。输入参数不能代替实测。
+- **看图**。用 `saie file view` 输出斜视、正面、俯视及适合问题的剖切或近景 PNG，逐张打开查看。图片缺失或视角不合适时先补图。写入结果不明时先检查磁盘文件，避免重复写入。
+- **续改**。优先修改与原件一致的源方案并另存。只有 SKP 时先查清目标、共享范围和可保留内容。若不能无损重建，说明缺口，索取源方案或就重建范围取得确认。不能把局部重建称为完整原件修改。
+
+## 看图纠错与交付
+
+保留原图全幅。先对齐可见面、遮挡顺序和透视，再沿同一段边及两端，逐个比较峰谷、宽高、层线、开间、空隙与收口。整体看不清时放大同一部位，补看侧面、底面或剖面。照片像素不能直接当成实测长度。新证据推翻原解读时先纠正解读。
+
+从最明显的差异定位控制参数。下层墙矮查墙顶和梁底，窗洞被挡查墙体内环和占位体，复制漂移查父级变换，屋面不符查坡向、截面和高点。每次只改相关参数，重建后用同一视角复查局部、相邻实例和全貌。不要同时改镜头、几何和材质。记录实际看过的视图、观察、修正和剩余疑点。
+
+交付最终 SKP、必要预览和可复用的源方案位置。分别说明文件写入、离线回读、实际看图、来源符合程度、可编辑范围及未验证项。遮挡处标明推断。未运行的检查写“未执行”，未解决的缺陷如实列出。离线回读无法证明桌面版已重开成功。
+
+## 按问题查阅
+
+- 照片复建先读[从图到几何](references/image-to-su-staged-template.md)。有争议时查[来源误读诊断](references/source-reading-diagnostics.md)、[参考图对照](references/reference-comparison.md)和[定义性形态复核](references/form-feature-review.md)。
+- 多体量、高差及返修查[建模方法](references/modeling-method-playbook.md)。按图定位查[图纸与平面复核](references/cad-to-su-fidelity.md)。
+- 建筑分层、复制和例外查[构件层级](references/hierarchical-component-workflow.md)及[实例排列](references/instance-layout-contract.md)。
+- 墙窗、楼板与节点查[空间与构件装配](references/assembly-review.md)。深化时查[立面表皮复核](references/facade-skin-review.md)，交付前查[材质与可编辑性](references/materials-editability-review.md)。
+
+<!--
+The contents of this file are subject to the Common Public Attribution License Version 1.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at the LICENSE file distributed with this skill. The License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have been added to cover use of software over a computer network and provide for limited attribution for the Original Developer. In addition, Exhibit A has been modified to be consistent with Exhibit B.
+Software distributed under the License is distributed on an “AS IS” basis, WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License for the specific language governing rights and limitations under the License.
+The Original Code is adai-sketchup-skill-mcp (ADAI SketchUp Open Base).
+建筑建模 Skill 由 ADAI 老王提供
+Copyright 2026 ADAI contributors. See NOTICE and CHANGES.md in the skill directory.
+-->
+# 从图到几何
+
+用于照片复建与主形返修。读图结论先画进结构草图，确认后再转成几何参数。逐张分析见[来源图解析](source-analyzer-prompt.md)，前景裁切和大空腔见[构图定位](projection-brief-guide.md)。
+
+## 先组织主体，再组织算法
+
+沿轮廓连续性、遮挡边和屋面转折区分主体。用“左前低体、后方长体”等位置说明帮助对应原图。确定各自主轴与局部原点，分清相连、相交和前后遮挡。名称只帮助寻址，实际布置来自来源。
+
+选一个可信宽度或开间作尺度基准，从同一平面或可比方向估计其他长度、高点、低点和转折位置。用这些关系推方案尺寸。看不见的深度、背面和支承可合理补全，已显示的不等宽、错位和非对称则保留。
+
+独立或重复部件可先局部建好再摆放，跨主体和场地关系也可直接沿项目基准构造。函数在局部计算时，先把输入换到该局部基准，输出再变换。已是项目坐标的几何不再重复摆放。连接、穿插、出挑和空隙按来源表达。
+
+## 让控制参数对应能看见的变化
+
+- 若轮廓沿某方向不变，可将该闭合截面沿该方向挤出。在 `extrude` 中用 `plane` 选择 xz 或 yz 平面，用 `vector` 指定沿 Y 或 X 的实际进深。正面有起伏本身不能证明背后是相同截面。进深也变化时改用对应截面/网格。
+- 处理变截面时，沿长轴设站点，每站从两侧边缘、峰谷和局部宽度推截面。连接对应点成共享边界网格。先让控制点表达轮廓转折，再增加采样密度。不同主体分别控制边界、轴向和高度。镜像或缩放适用于来源确实相同的部分。
+- 确定立面节奏时，从可见洞口边界求宽度、间距及上口，先构造洞口与宿主。规律部分复用母型，端头、高低变化和特殊跨度保留各自参数。
+- 区分接触与空隙时，先判断共边、搭接、悬挑、退进或分离。实际相接的边共用接点/标高。屋檐与墙、幕墙与结构等可有不同边界，用来源中的偏移、支承和缝隙联系它们。
+
+## 构造后沿同一条线核对
+
+选择与来源可对应的视角，先沿整体剪影看高点—低点—转折，再看主体占比、遮挡次序、连接与空隙。从来源里的具体一段边或接点，在模型中找到对应位置。缺乏可靠对应时先选能显示相同可见面和遮挡次序的模型视图。全图太小则打开当前部位的原图局部。沿连续可见的层线、檐线或开间逐个对应，遮挡处保留未知，并据此纠正此前的文字解析。
+
+坡向错误先查局部轴，错位查布置，过高查标高链，曲面失真查截面和边界。调整后复查这段及完整组合。颜色、组件数量和局部缺陷修好，都不能代替整体关系符合来源。
+
+轮廓沿进深变化时，查[曲面与边界](curved-architecture-rules.md)。主形清楚后按[分阶段复建](progressive-image-reconstruction.md)核对后续结果。
+
+<!--
+The contents of this file are subject to the Common Public Attribution License Version 1.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at the LICENSE file distributed with this skill. The License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have been added to cover use of software over a computer network and provide for limited attribution for the Original Developer. In addition, Exhibit A has been modified to be consistent with Exhibit B.
+Software distributed under the License is distributed on an “AS IS” basis, WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License for the specific language governing rights and limitations under the License.
+The Original Code is adai-sketchup-skill-mcp (ADAI SketchUp Open Base).
+建筑建模 Skill 由 ADAI 老王提供
+Copyright 2026 ADAI contributors. See NOTICE and CHANGES.md in the skill directory.
+-->
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc: Noto Serif CJK SC:style=Bold
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc: Noto Serif CJK TC:style=Bold
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc: Noto Serif CJK JP:style=Bold
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc: Noto Serif CJK HK:style=Bold
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc: Noto Serif CJK KR:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans CJK JP:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans CJK HK:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans CJK KR:style=Regular
+/home/hatch/.local/share/fonts/LXGWWenKai-Medium.ttf: LXGW WenKai,霞鶩文楷,霞鹜文楷,LXGW WenKai Medium,霞鶩文楷 Medium,霞鹜文楷 Medium:style=Medium,Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans CJK SC:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans CJK TC:style=Regular
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc: Noto Serif CJK SC:style=Regular
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc: Noto Serif CJK TC:style=Regular
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc: Noto Serif CJK JP:style=Regular
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc: Noto Serif CJK KR:style=Regular
+/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc: Noto Serif CJK HK:style=Regular
+/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf: Droid Sans Fallback:style=Regular
+/home/hatch/.local/share/fonts/SmileySans-Oblique.otf: Smiley Sans,得意黑,Smiley Sans Oblique:style=Oblique,斜体,Regular
+/home/hatch/.local/share/fonts/SmileySans-Oblique.ttf: Smiley Sans,得意黑,Smiley Sans Oblique:style=Oblique,斜体,Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans Mono CJK TC:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans Mono CJK SC:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans Mono CJK KR:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans Mono CJK HK:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans Mono CJK JP:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans Mono CJK SC:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans Mono CJK TC:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans Mono CJK HK:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans Mono CJK KR:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc: Noto Sans Mono CJK JP:style=Regular
+/home/hatch/.local/share/fonts/LXGWWenKai-Regular.ttf: LXGW WenKai,霞鶩文楷,霞鹜文楷:style=Regular
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans CJK JP:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans CJK KR:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans CJK HK:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans CJK TC:style=Bold
+/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc: Noto Sans CJK SC:style=Bold
+-rwxrwxr-x 1 root nogroup 253 Dec 23 02:48 tools/saie/.venv/bin/saie
+
+exec
+/bin/bash -lc "file su-modeling/contact*; python - <<'PY'
+import importlib.util
+for name in ['PIL','cairo','cairosvg','playwright','reportlab','fitz','svglib','wand','numpy']:
+ print(name, importlib.util.find_spec(name))
+PY
+which chromium chromium-browser google-chrome pdftoppm pdftocairo; ls /usr/bin | grep -E 'svg|jpeg|"'^gs$|''^gm$|pdf|vips'"'
+cat /home/hatch/.codex/skills/professional-sketchup-modeling-offline/references/{source-analyzer-prompt,projection-brief-guide}.md" in /home/hatch/workspace
+ succeeded in 0ms:
+su-modeling/contact-sheet-small.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 2400x1973, components 3
+su-modeling/contact-sheet.jpg:       JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 9085x7468, components 3
+/bin/bash: line 1: python: command not found
+/usr/bin/pdftoppm
+/usr/bin/pdftocairo
+gm
+pdfattach
+pdfdetach
+pdffonts
+pdfimages
+pdfinfo
+pdfseparate
+pdfsig
+pdftocairo
+pdftohtml
+pdftoppm
+pdftops
+pdftotext
+pdfunite
+# 来源图解析
+
+逐张打开本地原图，保留图片编号与简短描述。看不到原图时标明原因，不把文件名或既有描述当成视觉证据。多图不合并、不跳图。需要结构化记录时可按下列字段整理，保留原图供对照。
+
+```json
+{
+  "image_id": "",
+  "visible_facts": [],
+  "geometry_cues": [],
+  "spatial_relations": [],
+  "style_hypotheses": [],
+  "possible_roof_types": [],
+  "scale_clues": [],
+  "occlusions": [],
+  "unknowns": []
+}
+```
+
+`visible_facts` 只写直接看见的内容。推断放入 `style_hypotheses` 或 `possible_roof_types`。不可确认内容写入 `unknowns`。描述主体与附属体、层数和退台、宽深比例、屋脊/檐线/转折、开敞空间/廊道/洞口/负空间、材质/颜色/明暗/遮挡。多图标注是否可能为同一主体、视角差异和冲突。冲突保留并标记 `conflict: true`。
+
+不要根据风格名称推定完整构造或补造尺寸。先把可见事实和主要疑点落实到草图。
+
+<!--
+The contents of this file are subject to the Common Public Attribution License Version 1.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at the LICENSE file distributed with this skill. The License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have been added to cover use of software over a computer network and provide for limited attribution for the Original Developer. In addition, Exhibit A has been modified to be consistent with Exhibit B.
+Software distributed under the License is distributed on an “AS IS” basis, WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License for the specific language governing rights and limitations under the License.
+The Original Code is adai-sketchup-skill-mcp (ADAI SketchUp Open Base).
+建筑建模 Skill 由 ADAI 老王提供
+Copyright 2026 ADAI contributors. See NOTICE and CHANGES.md in the skill directory.
+-->
+# 构图定位
+
+单图包含裁切的前景、远处楼群、庭院或大空腔时，先找少量影响构图的主体和空隙。用“左前遮挡体”“中部主楼”“右后翼楼”“穿过底层的通廊”等稳定称呼。区分主要主体、近处框景、远处背景和需要保留的负空间。
+
+需要量化构图时，在方向纠正后的原图上记录可见范围 `[左, 上, 右, 下]`。横坐标除以全图宽度，纵坐标除以全图高度，左上为原点。比如左侧贴边的裁切物可记为 `[0, 0.3, 0.18, 1]`。这些数据只供读图，不能当成建筑尺寸或直接传给建模命令。
+
+比较左右占比、近远尺度、地平线、遮挡顺序、实体与空隙相接处。被画幅切掉的楼只记录看得见的范围，不用框外假设锁定高度。背景或树木只作为定位线索，除非任务明确包含它们。外框吻合后还要逐段检查剪影和转折。
+
+<!--
+The contents of this file are subject to the Common Public Attribution License Version 1.0 (the “License”); you may not use this file except in compliance with the License. You may obtain a copy of the License at the LICENSE file distributed with this skill. The License is based on the Mozilla Public License Version 1.1 but Sections 14 and 15 have been added to cover use of software over a computer network and provide for limited attribution for the Original Developer. In addition, Exhibit A has been modified to be consistent with Exhibit B.
+Software distributed under the License is distributed on an “AS IS” basis, WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License for the specific language governing rights and limitations under the License.
+The Original Code is adai-sketchup-skill-mcp (ADAI SketchUp Open Base).
+建筑建模 Skill 由 ADAI 老王提供
+Copyright 2026 ADAI contributors. See NOTICE and CHANGES.md in the skill directory.
+-->
+
+exec
+/bin/bash -lc "python3 - <<'PY'
+import importlib.util
+for name in ['PIL','cairo','cairosvg','playwright','reportlab','fitz','svglib','wand','numpy']:
+ print(name, importlib.util.find_spec(name))
+PY
+which node; ldconfig -p | grep -E 'pango|rsvg|cairo'; 
+mkdir -p /tmp/villa_review
+for i in su-modeling/page-*.jpg; do gm convert \""'$i" -resize 820x /tmp/villa_review/$(basename "$i"); done' in /home/hatch/workspace
+ succeeded in 2683ms:
+PIL ModuleSpec(name='PIL', loader=<_frozen_importlib_external.SourceFileLoader object at 0x771a7ff3b4a0>, origin='/usr/lib/python3/dist-packages/PIL/__init__.py', submodule_search_locations=['/usr/lib/python3/dist-packages/PIL'])
+cairo None
+cairosvg None
+playwright None
+reportlab None
+fitz None
+svglib None
+wand None
+numpy ModuleSpec(name='numpy', loader=<_frozen_importlib_external.SourceFileLoader object at 0x771a7ff77a40>, origin='/usr/lib/python3/dist-packages/numpy/__init__.py', submodule_search_locations=['/usr/lib/python3/dist-packages/numpy'])
+/usr/bin/node
+	librsvg-2.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/librsvg-2.so.2
+	libpangoxft-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoxft-1.0.so.0
+	libpangoxft-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoxft-1.0.so
+	libpangoft2-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoft2-1.0.so.0
+	libpangoft2-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangoft2-1.0.so
+	libpangocairo-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangocairo-1.0.so.0
+	libpangocairo-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpangocairo-1.0.so
+	libpango-1.0.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libpango-1.0.so.0
+	libpango-1.0.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libpango-1.0.so
+	libharfbuzz-cairo.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-cairo.so.0
+	libharfbuzz-cairo.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libharfbuzz-cairo.so
+	libcairo.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo.so.2
+	libcairo.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo.so
+	libcairo-script-interpreter.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-script-interpreter.so.2
+	libcairo-script-interpreter.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-script-interpreter.so
+	libcairo-gobject.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-gobject.so.2
+	libcairo-gobject.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcairo-gobject.so
+
+exec
+/bin/bash -lc "gm identify -format '%f %w %h\\n' su-modeling/page-*.jpg; ls -la /tmp/villa_review/; node -v; which ruby" in /home/hatch/workspace
+ exited 1 in 0ms:
+page-01.jpg 1817 1867
+page-02.jpg 1737 2857
+page-03.jpg 1820 2857
+page-04.jpg 1770 2857
+page-05.jpg 1744 2857
+page-06.jpg 1740 2857
+page-07.jpg 1797 2857
+page-08.jpg 1780 2857
+page-09.jpg 1760 2857
+page-10.jpg 1750 2857
+page-11.jpg 1757 2857
+page-12.jpg 1777 2857
+page-13.jpg 1940 2857
+page-14.jpg 1760 2857
+page-15.jpg 1840 2857
+page-16.jpg 1884 2857
+page-17.jpg 1864 2857
+
+total 2272
+drwxrwx---  2 root root    380 Dec 23 03:33 .
+drwxrwxrwt 15 root root    340 Dec 23 03:34 ..
+-rw-rw----  1 root root  68905 Dec 23 03:33 page-01.jpg
+-rw-rw----  1 root root 130512 Dec 23 03:33 page-02.jpg
+-rw-rw----  1 root root 148184 Dec 23 03:33 page-03.jpg
+-rw-rw----  1 root root 133818 Dec 23 03:33 page-04.jpg
+-rw-rw----  1 root root 125503 Dec 23 03:33 page-05.jpg
+-rw-rw----  1 root root 163417 Dec 23 03:33 page-06.jpg
+-rw-rw----  1 root root 166267 Dec 23 03:33 page-07.jpg
+-rw-rw----  1 root root 141439 Dec 23 03:33 page-08.jpg
+-rw-rw----  1 root root 125942 Dec 23 03:33 page-09.jpg
+-rw-rw----  1 root root 144622 Dec 23 03:33 page-10.jpg
+-rw-rw----  1 root root 142959 Dec 23 03:33 page-11.jpg
+-rw-rw----  1 root root 147735 Dec 23 03:33 page-12.jpg
+-rw-rw----  1 root root 148913 Dec 23 03:33 page-13.jpg
+-rw-rw----  1 root root 137269 Dec 23 03:33 page-14.jpg
+-rw-rw----  1 root root 140373 Dec 23 03:33 page-15.jpg
+-rw-rw----  1 root root 124898 Dec 23 03:33 page-16.jpg
+-rw-rw----  1 root root 104180 Dec 23 03:33 page-17.jpg
+v24.22.1
+
+exec
+/bin/bash -lc 'gm convert su-modeling/page-02.jpg -crop 504x430+1018+338 +repage -resize 200% /tmp/villa_review/zoom-2.png' in /home/hatch/workspace
+ succeeded in 210ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-02.jpg -crop 542x454+233+965 +repage -resize 180% /tmp/villa_review/zoom-2.png' in /home/hatch/workspace
+ succeeded in 237ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-17.jpg -crop 1175x843+340+1292 +repage -resize 100% /tmp/villa_review/zoom-17.png' in /home/hatch/workspace
+ succeeded in 309ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-16.jpg -crop 675x529+258+1470 +repage -resize 170% /tmp/villa_review/zoom-16.png' in /home/hatch/workspace
+ succeeded in 230ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-15.jpg -crop 555x411+1225+1802 +repage -resize 160% /tmp/villa_review/zoom-15.png' in /home/hatch/workspace
+ succeeded in 51ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-16.jpg -crop 608x490+1100+100 +repage -resize 165% /tmp/villa_review/zoom-16.png' in /home/hatch/workspace
+ succeeded in 182ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-08.jpg -crop 460x400+1228+1810 +repage -resize 160% /tmp/villa_review/zoom-8.png' in /home/hatch/workspace
+ succeeded in 34ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-14.jpg -crop 640x441+980+797 +repage -resize 150% /tmp/villa_review/zoom-14.png' in /home/hatch/workspace
+ succeeded in 107ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-12.jpg -crop 1540x477+166+253 +repage -resize 100% /tmp/villa_review/zoom-12.png' in /home/hatch/workspace
+ succeeded in 117ms:
+exec
+/bin/bash -lc 'gm convert su-modeling/page-13.jpg -crop 1580x429+146+962 +repage -resize 85% /tmp/villa_review/zoom-13.png' in /home/hatch/workspace
+ succeeded in 68ms:
+exec
+/bin/bash -lc "ls /usr/share/fonts/truetype/; fc-list :family | sort -u | head -80; ls /usr/share/gir-1.0 | grep -E 'Rsvg|Cairo'; which gjs; ls -lah su-modeling/villa/" in /home/hatch/workspace
+ succeeded in 0ms:
+dejavu
+droid
+liberation
+libreoffice
+lyx
+noto
+/home/hatch/.local/share/fonts/AbrilFatface.ttf: Abril Fatface:style=Regular
+/home/hatch/.local/share/fonts/BodoniModa.ttf: Bodoni Moda
+/home/hatch/.local/share/fonts/BodoniModa.ttf: Bodoni Moda:style=Black
+/home/hatch/.local/share/fonts/BodoniModa.ttf: Bodoni Moda:style=Bold
+/home/hatch/.local/share/fonts/BodoniModa.ttf: Bodoni Moda:style=ExtraBold
+/home/hatch/.local/share/fonts/BodoniModa.ttf: Bodoni Moda:style=Medium
+/home/hatch/.local/share/fonts/BodoniModa.ttf: Bodoni Moda:style=Regular
+/home/hatch/.local/share/fonts/BodoniModa.ttf: Bodoni Moda:style=SemiBold
+/home/hatch/.local/share/fonts/Cinzel.ttf: Cinzel
+/home/hatch/.local/share/fonts/Cinzel.ttf: Cinzel:style=Black
+/home/hatch/.local/share/fonts/Cinzel.ttf: Cinzel:style=Bold
+/home/hatch/.local/share/fonts/Cinzel.ttf: Cinzel:style=Regular
+/home/hatch/.local/share/fonts/CinzelDecorative.ttf: Cinzel Decorative:style=Regular
+/home/hatch/.local/share/fonts/DancingScript.ttf: Dancing Script
+/home/hatch/.local/share/fonts/DancingScript.ttf: Dancing Script:style=Bold
+/home/hatch/.local/share/fonts/DancingScript.ttf: Dancing Script:style=Medium
+/home/hatch/.local/share/fonts/DancingScript.ttf: Dancing Script:style=Regular
+/home/hatch/.local/share/fonts/DancingScript.ttf: Dancing Script:style=SemiBold
+/home/hatch/.local/share/fonts/GreatVibes.ttf: Great Vibes:style=Regular
+/home/hatch/.local/share/fonts/Inter.ttf: Inter
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=Black
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=Bold
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=ExtraBold
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=ExtraLight
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=Light
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=Medium
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=Regular
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=SemiBold
+/home/hatch/.local/share/fonts/Inter.ttf: Inter:style=Thin
+/home/hatch/.local/share/fonts/LXGWWenKai-Medium.ttf: LXGW WenKai,霞鶩文楷,霞鹜文楷,LXGW WenKai Medium,霞鶩文楷 Medium,霞鹜文楷 Medium:style=Medium,Regular
+/home/hatch/.local/share/fonts/LXGWWenKai-Regular.ttf: LXGW WenKai,霞鶩文楷,霞鹜文楷:style=Regular
+/home/hatch/.local/share/fonts/Lobster.ttf: Lobster:style=Regular
+/home/hatch/.local/share/fonts/LongCang.ttf: Long Cang,有字库龙藏体:style=Regular
+/home/hatch/.local/share/fonts/MaShanZheng.ttf: Ma Shan Zheng:style=Regular
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=Black
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=Bold
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=ExtraBold
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=ExtraLight
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=Light
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=Medium
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=Regular
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=SemiBold
+/home/hatch/.local/share/fonts/Montserrat.ttf: Montserrat,Montserrat Thin:style=Thin,Regular
+/home/hatch/.local/share/fonts/Pacifico.ttf: Pacifico:style=Regular
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption Black
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption Bold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption ExtraBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption Medium
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiCondensed
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiCondensed Black
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiCondensed Bold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiCondensed ExtraBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiCondensed Medium
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiCondensed SemiBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiCondensed SemiLight
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiExpanded
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiExpanded Black
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiExpanded Bold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiExpanded ExtraBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiExpanded Medium
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiExpanded SemiBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiExpanded SemiLight
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Caption SemiLight
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display Black
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display Bold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display ExtraBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display Medium
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiCondensed
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiCondensed Black
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiCondensed Bold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiCondensed ExtraBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiCondensed Medium
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiCondensed SemiBold
+/home/hatch/.local/share/fonts/PlayfairDisplay.ttf: Playfair,Playfair Micro SmCond SmLight:style=Display SemiCondensed SemiLight
+sort: write failed: 'standard output': Broken pipe
+sort: write error
+PangoCairo-1.0.gir
+total 36K
+drwxrws--- 1 root root  62 Dec 23 03:33 .
+drwxrws--- 1 root root 640 Dec 23 03:33 ..
+-rw-rw---- 1 root root 36K Dec 23 03:34 sketch-log.txt
+-rw-rw---- 1 root root   0 Dec 23 03:33 sketch-result.txt
+
+codex
+我在同目录找到了教材的过程页。图 8-52 和 8-91 显示门廊横梁与二层阳台相接，图 8-159 能看清车行大门和街角人行道的相对位置。教材提到可用默认人物参照，但扫描图里看不清完整人像，我会把人物身高和比例换算都标成假设。
+exec
+/bin/bash -lc "python3 - <<'PY'
+import numpy as np
+for lines in [[(501,16,650,78),(680,61,950,186),(292,273,820,331),(325,314,819,354),(292,541,576,507),(650,175,891,250),(679,286,814,310),(706,520,1166,469)], [(347,155,501,16),(256,295,292,273),(650,78,680,61),(256,525,292,541),(346,370,501,350),(576,505,706,522),(90,460,255,525),(124,516,256,525)]]:
+ a,b=[],[]
+ for x,y,X,Y in lines:
+  m=(Y-y)/(X-x)
+  a.append([-m,1]);b.append(y-m*x)
+ print(np.linalg.lstsq(a,b,rcond=None))
+PY" in /home/hatch/workspace
+ succeeded in 94ms:
+(array([1449.54784122,  414.99662727]), array([1151.87495252]), 2, array([2.86880889, 0.57542653]))
+(array([ 25.1431051, 440.5180936]), array([6111.17561579]), 2, array([2.86661229, 1.29726704]))
+
+codex
+草图会分成两张。一张按图 8-165 的街角视角标构件，另一张用平面和立面说明进深、层高和遮挡关系。我会把背面用虚线单独标出，避免把教材没拍到的开窗画成已知条件。
+exec
+/bin/bash -lc "which gcc; ls /usr/include/librsvg*; pkg-config --libs --cflags cairo librsvg-2.0; cat > /tmp/villa_review/render.c <<'EOF'
+#include <stdio.h>
+#include <stdlib.h>
+typedef void RsvgHandle;
+typedef void cairo_t;
+typedef void cairo_surface_t;
+extern RsvgHandle* rsvg_handle_new_from_file(const char*,void*);
+extern int rsvg_handle_render_cairo(RsvgHandle*,cairo_t*);
+extern cairo_surface_t *cairo_image_surface_create(int,int,int);
+extern cairo_t *cairo_create(cairo_surface_t*);
+extern void cairo_scale(cairo_t*,double,double);
+extern int cairo_surface_write_to_png(cairo_surface_t*,const char*);
+int main(int argc, char**argv){
+ RsvgHandle*svg=rsvg_handle_new_from_file(argv[1],0);
+ if("'!svg){fprintf(stderr,"SVG load failed'"\\n\");return 1;}
+ double z=atof(argv[3]);
+ cairo_surface_t *surf=cairo_image_surface_create(0,(int)(2400*z),(int)(1650*z));
+ cairo_t*cr=cairo_create(surf);
+ cairo_scale(cr,z,z);
+ if("'!rsvg_handle_render_cairo(svg,cr))return 2;
+ return cairo_surface_write_to_png(surf,argv[2]);
+}
+EOF
+gcc -o /tmp/villa_review/render /tmp/villa_review/render.c -l:librsvg-2.so.2 -lcairo; ls -l /tmp/villa_review/render' in /home/hatch/workspace
+ succeeded in 109ms:
+/usr/bin/gcc
+ls: cannot access '/usr/include/librsvg*': No such file or directory
+Package librsvg-2.0 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `librsvg-2.0.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'librsvg-2.0', required by 'virtual:world', not found
+-rwxrwx--- 1 root root 16320 Dec 23 03:36 /tmp/villa_review/render
+
+exec
+/bin/bash -lc "cd /tmp/villa_review && cat >base.js <<'VILLA2D'
+
+const fs=require('fs');
+let out='', uid=0, seed=31661;
+const ink='#1e3541', deep='#132e3b', sub='#4b6368', light='#93a4a4', rule='#bfcbc7',paper='#fcfbf7',o='#ac501f', clay='#bf5e30', teal='#126e70',teal2='#498784',mint='#e6f0ed',sage='#788f74',gray='#e4e7e5',white='#fffffc',glass='#b5d2d6',frame='#233c47',wood='#75563d',roof='#d6dfdc',ochre='#f6eee1',none='none',soft='#f5f7f3',fg='#fdfcf8';
+const C='Noto Sans CJK SC',F='Noto Serif CJK SC',L='Inter, Liberation Sans, Noto Sans CJK SC';
+const add=s=>out+=s+'\\n', fix=x=>typeof x=='number'?Math.round(x*100)/100:x;
+function rng(){seed=(seed*16807)%2147483647;return seed/2147483647}
+function sty(f,s,w,a=''){return 'fill=\"'+f+'\" stroke=\"'+s+'\" stroke-width=\"'+w+'\" '+a}
+function group(t='',attrs=''){add('<g transform=\"'+t+'\" '+attrs+'>')}
+const end=()=>add('</g>'), tr=(x,y,z=1)=>'translate('+x+','+y+') scale('+z+')';
+function p(d,f=none,s=ink,w=1,a=''){add('<path d=\"'+d+'\" '+sty(f,s,w,a)+'/>' )}
+function xy(arr){return arr.map(q=>fix(q[0])+','+fix(q[1])).join(' ')}
+function poly(arr,f=white,s=ink,w=1,a=''){add('<polygon points=\"'+xy(arr)+'\" '+sty(f,s,w,a)+'/>' )}
+function chain(arr,s=ink,w=1,a=''){add('<polyline points=\"'+xy(arr)+'\" '+sty(none,s,w,a)+'/>' )}
+function line(x,y,X,Y,s=ink,w=1,a=''){p('M'+fix(x)+' '+fix(y)+' L'+fix(X)+' '+fix(Y),none,s,w,a)}
+function box(x,y,W,H,f=none,s=none,w=1,a=''){add('<rect x=\"'+fix(x)+'\" y=\"'+fix(y)+'\" width=\"'+fix(W)+'\" height=\"'+fix(H)+'\" '+sty(f,s,w,a)+'/>' )}
+function el(x,y,rx,ry,f=white,s=none,w=1,a=''){add('<ellipse cx=\"'+fix(x)+'\" cy=\"'+fix(y)+'\" rx=\"'+fix(rx)+'\" ry=\"'+fix(ry)+'\" '+sty(f,s,w,a)+'/>' )}
+function dot(x,y,r,f=ink,s=none,w=1,a=''){el(x,y,r,r,f,s,w,a)}
+function txt(x,y,t,size=26,color=ink,weight=400,an='start',font=C,a=''){add('<text x=\"'+x+'\" y=\"'+y+'\" fill=\"'+color+'\" font-family=\"'+font+'\" font-size=\"'+size+'\" font-weight=\"'+weight+'\" text-anchor=\"'+an+'\" '+a+'>'+t+'</text>')}
+function num(x,y,t,size=24,color=ink,an='start',weight=600){txt(x,y,t,size,color,weight,an,L)}
+function circleId(x,y,n,r=23,f=teal){dot(x,y,r,f,white,r>20?2:1.25);num(x,y+r*.35,String(n).padStart(2,'0'),r*.94,white,'middle',700)}
+function clip(arr){let id='clip'+(++uid);add('<defs><clipPath id=\"'+id+'\"><polygon points=\"'+xy(arr)+'\"/></clipPath></defs>');group('','clip-path=\"url(#'+id+')\"')}
+const opacity=v=>'opacity=\"'+v+'\"',dash=(a=9,b=6)=>'stroke-dasharray=\"'+a+' '+b+'\"';
+function grad(id,col1,col2,x=0,y=1){add('<linearGradient id=\"'+id+'\" x2=\"'+x+'\" y2=\"'+y+'\"><stop offset=\"0\" stop-color=\"'+col1+'\"/><stop offset=\"1\" stop-color=\"'+col2+'\"/></linearGradient>')}
+function openpage(page,title,kicker){
+out='';uid=0; seed=31661;
+add('<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"2400\" height=\"1650\" viewBox=\"0 0 2400 1650\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xml:lang=\"zh-CN\">');
+add('<title>街角别墅 · '+title+' | 建模前结构确认草图 '+page+'/2</title><defs>');
+grad('sky','#e8f0ef',paper);grad('road','#edece6',paper);grad('wall','#e0e8e6','#f1f3ee',1,.4);grad('glass','#8aaeb4','#d6e5e5',.22,1);grad('eave','#82979e','#c9d5d2',0,1);grad('tint','#b0c7c2','#f6f6f1',1,0);
+add('<pattern id=\"h\" width=\"14\" height=\"14\" patternUnits=\"userSpaceOnUse\"><path d=\"M-2 2L2 -2M0 14L14 0M12 16L16 12\" fill=\"none\" stroke=\"#d7a97a\" stroke-width=\"1.05\"/></pattern><pattern id=\"g\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 8L8 0\" stroke=\"#96acaa\" stroke-width=\"0.8\"/></pattern></defs>');
+box(0,0,2400,1650,paper);
+box(80,50,9,99,teal);
+txt(115,78,'照片复建     /     结构草图     ·     建模前确认稿',27,teal,700);
+txt(112,150,'街角别墅',64,deep,700,'start',F);
+line(412,104,412,151,rule,2);
+txt(449,144,title,43,ink,700);
+txt(1905,88,kicker,26,sub,400,'end');txt(1905,139,'估算尺寸均以毫米计     /     比例示意',24,sub,400,'end');
+line(1953,54,1953,148,rule,2);
+num(2005,142,'0'+page,101,teal,'start',700);num(2180,138,'/  02',43,sub,'start',500);
+line(80,187,2320,187,ink,2);
+}
+function savepage(i,left,right){
+line(80,1567,2320,1567,ink,1.8);
+txt(80,1615,left,23,sub);txt(2320,1615,right,23,sub,500,'end');
+add('</svg>');fs.writeFileSync('villa-0'+i+'.svg',out);
+}
+function figure(x,y,h,col=clay){
+group(tr(x,y,h/170));
+p('M-4 -146 L-4 -150 Q-10 -153 -9 -162 Q-8 -171 1 -170 Q10 -169 9 -162 L10 -155 L7 -151 L6 -147 L15 -143 C20 -141 19 -130 20 -124 L22 -106 L23 -85 Q24 -78 20 -78 L17 -84 L14 -106 L11 -116 L10 -95 L13 -83 L11 -50 L8 -11 Q8 -7 15 -4 L15 -1 L2 -1 L1 -8 L2 -45 L-1 -72 L-5 -46 L-9 -8 L-4 -2 L-4 0 L-17 0 L-16 -9 L-14 -45 L-14 -78 L-13 -100 L-15 -117 L-18 -102 L-18 -83 L-22 -77 L-24 -82 L-24 -104 L-20 -128 Q-20 -141 -16 -142 Z',col,white,1.35);
+p('M-8 -83Q2 -81 11 -85 M-8 -145Q-1 -140 7 -145',none,white,1.5,opacity(.7));end();
+}
+function between(A,B,t){return [A[0]+(B[0]-A[0])*t,A[1]+(B[1]-A[1])*t]}
+function at(q,u,v){return between(between(q[0],q[1],u),between(q[3],q[2],u),v)}
+function piece(q,u,v,a,b){return [at(q,u,v),at(q,a,v),at(q,a,b),at(q,u,b)]}
+function cross(q,u,v,a,b,c=ink,w=1,attrs=''){chain([at(q,u,v),at(q,a,b)],c,w,attrs)}
+function slats(q,n,wooden=true){
+poly(q,frame,deep,1.7);
+for(let i=0;i<n;i++){
+ const h=.94/n;let k=.03+h*i;
+ poly(piece(q,.05,k,.95,k+h*.53),wooden?'#987659':'#72858a',none);cross(q,.05,k,.95,k,wooden?'#d2b799':'#bac5c0',.45)
+}
+}
+function rail(q){
+poly(q,'#c0dcdf',ink,2, 'fill-opacity=\".8\"');
+for(let t of [.02,.39,.6,.8,1]){cross(q,0,t,1,t,deep,1.85);cross(q,0,t-.03,1,t-.03,white,.43)}
+for(let t of [0,1])cross(q,t,0,t,1,deep,2.1)
+}
+function fence(q,n,k=2,cols=frame,weight=1.55){
+poly(q,'#51656a',deep,1.5,'fill-opacity=\".26\"');
+for(let j=0;j<=n;j++)cross(q,j/n,.04,j/n,.95,cols,weight);
+for(let j=0;j<=k;j++){cross(q,j/k,0,j/k,1,deep,weight*1.85);cross(q,j/k+.004,.01,j/k+.004,.98,'#73888b',weight*.4)}
+for(let t of [0,.06,.945,1])cross(q,0,t,1,t,deep,t==0?2.3:1.2)
+}
+function stone(q,rows=7,count=5,bg='#e7dfd2',mortar='#b5aa99',edge=ink){
+poly(q,bg,edge,1.2);
+for(let i=0;i<rows;i++){
+ for(let j=0;j<=count;j++){
+ const a=Math.max((j-i%2*.5)/count,0),b=Math.min((j+1-i%2*.5)/count,1);
+ if(b>a)poly(piece(q,a,i/rows,b,(i+1)/rows),['#eee6d7','#ded5c6','#e4dfd6','#ede7dd','#d4cdc0'][Math.floor(rng()*5)],mortar,.36,opacity(.78))
+ }
+} poly(q,none,edge,1.3)
+}
+
+VILLA2D" in /home/hatch/workspace
+ succeeded in 0ms:
+codex
+比例暂按人物高 1,700 毫米、车行门高约为身高的 0.82 倍来估。用门左端同一位置的高度比换算，门廊梁底约 3,200 毫米，梁顶约 3,800 毫米。图 8-36 的 1,524 毫米是照片匹配网格间距，我没把它当成建筑尺寸。
+exec
+/bin/bash -lc "cd /tmp/villa_review && cat >street.js <<'VILLA2D'
+
+function tree(x,y,h,w){
+group('translate('+x+' '+y+') scale('+w/100+' '+h/150+')');
+let t=[];
+for(let i=0;i<56;i++){
+ let a=Math.PI*2*i/56,r=.92+.15*rng();
+ t.push([Math.sin(a)*46*r*(1-.24*Math.cos(a)),-90-Math.cos(a)*58*r]);
+}
+poly(t,'#dce6d4','#708970',.9);
+for(let i=0;i<105;i++){
+ let a=i*2.4,r=Math.sqrt(rng())*.91;
+ let x=Math.sin(a)*44*r*(1-.2*Math.cos(a)),y=-90-Math.cos(a)*56*r;
+ let leaf=[],k=6+rng()*8;
+ for(let j=0;j<22;j++){
+  let b=j*Math.PI/11,R=k*(.63+.58*rng());leaf.push([x+R*Math.sin(b),y+R*Math.cos(b)*.86])
+ }
+ poly(leaf,['#ceddc2','#dae4ce','#b7cba9','#9fb89b','#cadabf'][Math.floor(rng()*5)],'#789271',.38,opacity(.78));
+}
+p('M-3 0 L-1 -46 L-17 -77 L0 -53 L2 -108 L4 -63 L23 -89 L5 -56 L3 0 Z','#63785d','#536c57',.7);
+for(let i=0;i<26;i++){
+ let d=i%2?-1:1,v=-50-rng()*59,x=d*(8+rng()*26);
+ chain([[1,v+10],[x*.58,v-1],[x,v-17]],'#5f755d',.77);line(x*.58,v-1,x*.55,v-17,'#5f755d',.57)
+}
+end()
+}
+function lamp(x,y,h){
+group(tr(x,y,h/500));
+el(0,0,13,3,'#80908c',none,0,opacity(.64));
+p('M-8 0 L-7 -159 L-4.4 -161 L-3.25 -439 L3.25 -439 L4.4 -161 L7 -159 L8 0Q0 3 -8 0Z',frame,deep,1.5);
+line(-3,-4,-3,-156,'#a3b5b2',2);line(-1.4,-163,-1.4,-438,'#819698',1.15);
+box(-8,-161,16,5,deep);box(-8,-440,16,6,deep);
+el(0,-467,34,31,'#f9f8e6',deep,3);
+p('M-34 -470 Q-1 -486 34 -470M-32 -468Q-26 -440 0 -439Q23 -439 33 -468',none,frame,5)
+p('M-33 -468Q0 -478 33 -468L32 -475 Q0 -488 -32 -475 Z',deep,deep,2);
+p('M-2 -477L1 -440M-26 -469Q-13 -440 0 -439Q19 -444 25 -469',none,ink,3.6);
+end();
+}
+openpage(1,'街角透视与构件','图 8-165 主视图   ·   图 8-34、8-35 照片匹配');
+group('translate(76 225) scale(1.392)');
+box(0,0,1170,431,'url(#sky)');
+box(0,462,1170,273,'url(#road)');
+line(0,463,1170,463,light,1);
+poly([[0,462],[75,462],[183,668],[207,670],[470,607],[829,732],[0,732]],'#f0efea',none);
+line(475,598,790,728,'#a9afac',1);
+p('M65 460L310 462L473 587Q490 598 472 604L207 666Q187 671 179 659Z','#c5cdcb',sub,1.3);
+p('M65 460L310 462L473 586Q487 592 471 597L207 658Q186 662 179 654Z','#e2e5df',sub,1.25);
+p('M536 467L1168 461L1168 475L823 549 Q795 555 768 547L552 504Z','#bac7c6',sub,1.35);
+p('M536 467L1168 461L1168 468L823 541 Q795 547 768 539L552 500Z','#e3e7e3',sub,1.3);
+clip([[65,460],[310,462],[473,586],[471,597],[191,660]]);
+for(let i=0;i<12;i++){let d=8+i*i*1.67;line(65,460+d,511,460+d*.65,'#b9c5c3',.68)}
+for(let i=0;i<6;i++)line(68+i*6,460,209+i*98,662,'#c7ceca',.55);
+end();
+for(let i=0;i<13;i++){let a=i/13;line(771+397*a,539-71*a,687+441*a,520-61*a,'#b2bfbc',.75)}
+poly([[291,539],[569,501],[729,526],[547,554],[420,569]],'#d5dad6',none);
+poly([[705,516],[937,469],[1081,468],[818,519]],'#c7d0cd',none);
+tree(201,452,165,152);tree(1040,460,195,134);
+fence([[115,423],[313,407],[313,541],[115,466]],74,8,'#47565a',1.8);
+lamp(82,468,88);lamp(94,486,121);lamp(120,514,198);
+poly([[300,371],[600,337],[867,382],[867,470],[586,498],[300,510]],'#b5c4c2',ink,1.7);
+poly([[300,370],[480,340],[480,474],[300,500]],'#94a9a8',ink,1.2);
+poly([[353,364],[397,360],[397,475],[353,484]],frame,deep,1.3);
+poly([[358,369],[392,365],[392,470],[358,478]],'url(#glass)',deep,1.6);
+let side=[[406,352],[617,327],[617,487],[406,474]];
+stone(side,7,4,'#d8d5c7','#b0ada1');poly(side,ink,none,0,opacity(.09));
+let slot=[[447,363],[506,355],[506,390],[447,396]];
+poly(slot,'url(#glass)',ink,3);cross(slot,.16,0,.16,1,ink,2);
+for(let x of [519,568]){
+  box(x-5,401,10,5,deep);box(x-4,391,8,15,'#fbf3d9',deep,1.6);box(x-6,389,12,3,deep);box(x-6,405,12,3,deep);box(x-2,407,4,6,frame)
+}
+poly([[608,324],[811,343],[811,472],[608,492]],white,ink,1.7);
+let gf=[[649,344],[798,351],[798,473],[649,488]];
+poly(gf,'url(#glass)',frame,3);
+poly(piece(gf,.21,.06,.79,.14),frame,none,0,opacity(.18));
+for(let i=1;i<5;i++)cross(gf,i/5,0,i/5,1,frame,4.9);
+slats(piece(gf,0,0,.2,1),23);slats(piece(gf,.8,0,1,1),22);
+poly([[345,344],[504,306],[649,331],[408,372],[345,370]],'url(#eave)',ink,1.4);
+poly([[339,264],[368,242],[367,345],[339,358]],'#a5b8b7',ink,1.45);
+poly([[347,155],[501,16],[501,310],[347,356]],'url(#wall)',ink,2.1);
+poly([[384,257],[407,246],[407,338],[384,343]],'#90aaaf',ink,2.6);
+poly([[387,261],[402,255],[402,333],[387,335]],glass,ink,1.3);
+line(397,258,397,336,frame,2);
+p('M501 16 L650 78 L894 176 V251 L650 175 V317 L501 302Z',white,ink,2.1);
+let bay=[[650,175],[889,250],[889,360],[650,317]];
+poly(bay,'url(#glass)',deep,3.1);
+poly(piece(bay,0,0,1,.10),deep,none,0,opacity(.2));
+for(let r of [.19,.32,.37,.51,.90]){clip(bay);cross(bay,r,-.1,r-.23,.87,white,3,opacity(.28));end()}
+cross(bay,.11,.406,1,.406,frame,5);
+for(let r of [.128,.223,.576,.872,.965])cross(bay,r,0,r,1,frame,5);
+for(let r of [.34,.46])cross(bay,r,.4,r,1,frame,5.15);
+slats(piece(bay,0,0,.127,1),26);slats(piece(bay,.58,0,.86,.405),9);
+poly([[787,267],[894,296],[894,372],[787,354]],white,ink,1.8);
+rail([[894,310],[919,299],[919,344],[894,353]]);
+poly([[914,299],[921,297],[921,346],[914,345]],white,ink,1.3);
+poly([[650,107],[681,91],[950,207],[893,221]],'url(#eave)',ink,1.8);
+poly([[650,78],[681,61],[681,91],[650,107]],'#e1eae6',ink,2);
+poly([[681,61],[950,186],[950,207],[681,91]],white,ink,2.1);
+for(let a of [0,.26,.48,.68,.85,1]){let x=682+242*a,y=110+96*a;el(x,y,5-2*a,2.6-1*a,frame,deep,.6,'transform=\"rotate(20 '+x+' '+y+')\"')}
+tree(846,482,165,120);
+rail([[650,292],[675,285],[675,319],[650,316]]);
+rail([[675,285],[818,307],[818,338],[675,319]]);
+poly([[257,296],[292,273],[292,541],[257,527]],'url(#wall)',ink,2);
+poly([[323,314],[820,356],[799,362],[321,333]],'url(#eave)',ink,1.5);
+for(let t of [0,.224,.425,.61,.77,.9,1])el(359+424*t,326+31*t,5.2-2*t,2.2-t,frame,deep,.5);
+p('M292 541 L292 273 L820 331 L820 356 L325 314 L325 536 Z',white,deep,2.25);
+p('M295 536 L295 280 L816 335',none,'#e0e8e6',.85);
+
+VILLA2D" in /home/hatch/workspace
+ succeeded in 0ms:
+exec
+/bin/bash -lc "cd /tmp/villa_review && cat >>street.js <<'VILLA2D'
+
+fence([[326,433],[577,426],[577,504],[326,533]],38,2,frame,3.7);
+stone([[576,426],[703,428],[703,522],[576,504]],8,4,'#e7e1d8','#a99d8c');
+poly([[697,426],[707,429],[707,523],[697,521]],'#f2efe8',sub,1.1);
+for(let a=0;a<3;a++){let x=593+a*39,y=487+a*4.5;box(x-4,y,9,6,ink,ink,1);box(x-3,y+3,7,2,'#efdaa9')}
+fence([[707,429],[762,427],[762,512],[707,522]],11,1,frame,3.4);
+stone([[762,427],[857,425],[857,500],[762,512]],8,4);
+fence([[857,414],[938,411],[938,491],[857,500]],24,2,frame,2.7);
+stone([[938,438],[966,438],[966,488],[938,491]],6,1.5);
+stone([[966,426],[1020,425],[1020,482],[966,488]],7,3);
+fence([[1020,420],[1063,420],[1063,476],[1020,482]],14,1,frame,2.5);
+stone([[1063,428],[1101,427],[1101,473],[1063,476]],6,2);
+for(let [x,y,s] of [[316,545,.83],[365,566,.93]]){
+group(tr(x,y,s));el(0,0,12,2,frame);box(-6,-92,12,92,'#627a7f',deep,1.7);box(-3,-90,3,88,'#abc0c0');box(-8,-92,17,9,frame,deep,1.5);el(8,-85,7,5,'#eee4cb',frame,1.6);end()
+}
+lamp(883,526,238);lamp(1074,493,163);lamp(226,646,510);
+el(406,537,22,3,'#72827b',none,0,opacity(.28));figure(406,535,115);
+function pin(n,points){
+ chain(points,white,3.8);chain(points,teal,1.22);
+ dot(...points[0],3.1,teal,white,.9);circleId(...points.at(-1),n,15.3)
+}
+pin(1,[[550,153],[444,69],[375,69]]);
+pin(2,[[836,142],[904,65],[998,65]]);
+pin(3,[[755,230],[935,230],[1001,162]]);
+pin(4,[[798,314],[928,314],[976,261]]);
+pin(5,[[357,300],[197,255],[132,255]]);
+pin(6,[[717,383],[637,383],[604,369]]);
+pin(7,[[625,468],[693,586],[731,586]]);
+pin(8,[[842,530],[920,607],[1009,607]]);
+pin(9,[[225,167],[164,110],[92,110]]);
+chain([[405,542],[439,619],[505,619]],clay,1.3);
+txt(514,626,'人物参照  1 700',18,o,700);
+end();
+line(1748,231,1748,1220,rule,1.6);
+let notes=[
+['两层主体','左侧大实墙留窄窗，首层向内退。','廊下开敞，二层向左伸出。'],
+['悬挑屋顶板','前檐从实墙转折处起挑，绕至右侧。','前挑约 1 000，板厚暂取 550。'],
+['二层门窗与格栅','左竖格栅旁为四扇玻璃门，上设亮窗。','右侧横格栅接窄窗，下方为实墙。'],
+['阳台栏杆','正面玻璃栏板配水平金属杆，','左端折回，右侧另设一段短栏。'],
+['门廊与大门框','左端宽柱落地，横梁接阳台板前沿。','梁下留空，车行门退在梁下。'],
+['首层推拉门','上下层门洞左边对齐。首层分五格，','两侧为百叶，中间三格为玻璃。'],
+['围墙与大门','双扇竖杆车行门接转角矮墙。','正面依次为人行门、墙垛和栅栏。'],
+['街角人行道','两侧人行道在车道口断开。','路缘转角倒圆，铺面宽约 1 800。'],
+['路灯与树木','球形灯头沿两条街道重复布置。','暂按左侧四盏、正面两盏及三处树冠。']
+];
+notes.forEach(([h,a,b],i)=>{
+ let y=251+112*i;circleId(1805,y-9,i+1,21);txt(1845,y,h,29,deep,700);txt(1845,y+34,a,23,sub);txt(1845,y+65,b,23,sub);
+});
+line(80,1277,2320,1277,rule,1.8);
+figure(132,1519,185);
+line(183,1334,183,1519,o,1.5);line(174,1334,192,1334,o,2);line(174,1519,192,1519,o,2);
+txt(230,1350,'人物标尺  /  假设',30,o,700);
+txt(230,1404,'按教材第 239 页提示，以人物模型作参照。',24,ink);
+txt(230,1446,'照片中人物头脚难辨，图中另绘 1 700 高人形，',24,ink);
+txt(230,1488,'与车行门并排估算。',24,ink);
+line(846,1324,846,1517,rule,1.4);
+txt(895,1350,'从人物到车行门',30,teal,700);
+txt(895,1404,'假设门顶略低于肩，门高约为身高的 0.82 倍。',24,ink);
+txt(895,1446,'1 700 × 0.82 ≈ 1 400。再比较图 8-165 中',24,ink);
+txt(895,1488,'门左端与相邻柱脚、梁底和梁顶的相对高度。',24,ink);
+line(1580,1324,1580,1517,rule,1.4);
+txt(1630,1350,'从车行门到门廊',30,teal,700);
+txt(1630,1404,'以门高为一份，梁底约 2.3 份，梁顶约 2.7 份。',24,ink);
+txt(1630,1446,'梁底净高约 3 200，梁顶约 3 800。',24,ink);
+txt(1630,1488,'进深与背面另见第 2 张图，所有尺寸均待确认。',24,ink);
+savepage(1,'图据    8-34、8-35  匹配照片      /      8-119、8-134  门窗分格      /      8-159、8-165  街景','本图只表达外形和相对位置，配色用于区分构件。');
+
+VILLA2D" in /home/hatch/workspace
+ succeeded in 0ms:
+exec
+/bin/bash -lc 'cd /tmp/villa_review && cat base.js street.js > sheet.js && node sheet.js && ./render villa-01.svg small1.png 0.625' in /home/hatch/workspace
+ succeeded in 691ms:
+codex
+街角透视草图已经画好。我对照过程图核过门窗分格，首层是两侧百叶、中间三格玻璃，二层是四扇玻璃门配上亮窗。右侧短栏杆也单独画出，和正面阳台栏杆分开。
+exec
+/bin/bash -lc "cd /tmp/villa_review && cat >plan.js <<'VILLA2D'
+
+openpage(2,'平面、立面与推测范围','图 8-52、8-91  体块   ·   图 8-154、8-159  场地');
+function label(x,y,t,s=25,c=ink,bold=500,an='middle'){txt(x,y,t,s,c,bold,an)}
+function subhead(x,y,z,h){num(x,y,z,33,teal);txt(x+55,y,h,33,deep,700)}
+function dim(x,X,y,a,t,c=teal,s=23,offset=0){
+ for(let k of [x,X]){line(k,a,k,y+(a<y?9:-9),c,1.15);line(k-5,y+6,k+5,y-6,c,2.3)}
+ line(x-8,y,X+8,y,c,1.5);label((x+X)/2,y-10+offset,t,s,c,600)
+}
+function vdim(y,Y,x,a,t,c=teal,s=23,k=0){
+ group('translate('+x+' '+Y+') rotate(-90)');dim(0,Y-y,0,a-x,t,c,s,k);end()
+}
+function topTree(x,y,r){
+ let q=[];
+ for(let i=0;i<70;i++){let t=i/70*Math.PI*2,rr=r*(.85+.2*rng());q.push([x+Math.cos(t)*rr,y+Math.sin(t)*rr])}
+ poly(q,'#d8e4d1',sage,1.7,'fill-opacity=\".84\"');
+ for(let i=0;i<10;i++){
+ let a=i/10*6.28+.08,b=r*(.61+.22*rng());
+ let px=x+b*Math.cos(a),py=y+b*Math.sin(a);
+ line(x,y,px,py,'#94aa8b',1.55);
+ line(x+(px-x)*.6,y+(py-y)*.6,px+Math.sin(a)*r*.2,py-Math.cos(a)*r*.2,'#94aa8b',1.1);
+ }
+ dot(x,y,6,sage)
+}
+function toplamp(x,y){dot(x,y,12,paper,teal,2);dot(x,y,5,teal);line(x-16,y,x+16,y,teal,1.5);line(x,y-16,x,y+16,teal,1.5)}
+function wall(x,X,y,th=12){box(x,y-th/2,X-x,th,'#c8bfab',frame,1.6);for(let j=x+17;j<X;j+=18)line(j,y-th/2,j,y+th/2,'#7c7568',.85)}
+function frontfence(x,X,y){
+ line(x,y-3,X,y-3,frame,2);line(x,y+3,X,y+3,frame,2);
+ for(let j=x;j<=X;j+=8)line(j,y-5,j,y+5,frame,1.3)
+ for(let k of [x,X])box(k-4,y-5,8,10,ink);
+}
+subhead(80,253,'A','首层平面与街角');
+label(1198,251,'上方为背面，下方为临街正面',24,sub,400,'end');
+subhead(1272,253,'B','正立面与门廊');
+label(2320,251,'隐去围墙、树木和路灯',24,sub,400,'end');
+line(1229,222,1229,1235,rule,1.55);
+box(80,332,81,874,'#eeefec');box(80,1115,1112,91,'#eeefec');
+box(248,415,828,614,'#f6f6f0');
+box(249,840,231,275,'#eeefec');
+p('M166 381 H250 V1093 Q250 1115 228 1115 H192 Q166 1115 166 1089Z','#e6eae5',sub,2);
+p('M480 1032 H1154 V1115 H512 Q480 1115 480 1083Z','#e6eae5',sub,2);
+p('M173 381 V1087 Q173 1108 192 1108 H229 Q243 1108 243 1092 V894 M487 1032 V1083 Q487 1108 512 1108 H1154',none,light,2.1);
+for(let i=205;i<1100;i+=49)if(i>=385)line(173,i,243,i,'#b9c6c2',1);
+for(let i=536;i<=1154;i+=49)line(i,1033,i,1108,'#b9c6c2',1);
+for(let y=385;y<829;y+=11)line(247,y,254,y,sub,1);
+line(250,385,250,831,ink,3);
+for(let y of [430,644,855,1080])toplamp(191,y);
+for(let x of [735,1045])toplamp(x,1090);
+topTree(334,617,64);topTree(912,950,50);topTree(1042,945,61);
+group('translate(129 685) rotate(-90)');label(0,0,'侧街',27,sub,500);end();
+label(805,1171,'正面道路',27,sub,600);
+label(365,1051,'车行入口',23,sub);
+p('M365 1017V978 M357 988 L365 977 L373 988',none,teal,3);
+p('M505 1088V983 M498 992L505 981L512 992',none,teal,2.4);
+box(592,1050,117,43,'#e6eae5');label(650,1080,'人行道',23,sub);
+vdim(1032,1115,1176,1143,'1 800',20===21?sub:teal,19);
+p('M197 1167L284 1102L324 1100M284 1102L293 1073',none,teal,3);
+dot(198,1167,8,teal);label(225,1192,'图 8-165 视向',23,teal,600,'start');
+p('M434 425H1014V615H852V839H540V615H434Z',white,none,0);
+box(434,425,580,55,ochre);box(434,425,580,55,'url(#h)');
+p('M434 615V425H1014V615H852 M434 615H540',none,o,3,dash(10,8));
+box(434,480,580,359,'#e2efec',none,0,'fill-opacity=\".43\"');
+box(540,615,312,224,white,none,0);
+p('M540 615V668M540 727V839H600M807 839H852V615',none,deep,10.4,'stroke-linecap=\"butt\"');
+line(540,668,540,727,frame,2.8);line(536,668,536,727,teal,1.5);
+box(600,835,207,8,glass,deep,1.7);
+for(let i=0;i<=5;i++)line(600+i*41.4,833,600+i*41.4,845,frame,2.2);
+for(let a of [600,765.6])for(let j=0;j<6;j++)line(a+j*7,832,a+j*7+2,845,wood,2.6);
+p('M440 615 H477 M516 615 H540',none,deep,8);
+p('M477 615 V577 Q516 577 516 615',none,sub,1.5);
+line(477,577,477,615,teal,2);
+box(434,480,580,359,none,teal,3.2,dash(18,7));
+p('M600 839 V885 H1060 V480 H1014',none,teal,2,dash(4,6));
+box(250,839,598,55,'#cedfdd',teal,2.3,'fill-opacity=\".59\"');
+box(250,819,23,75,ink,deep,2.6);box(252,821,19,71,'url(#g)');
+box(600,839,248,55,'#b0cecc',teal,1.7,'fill-opacity=\".73\"');
+chain([[600,839],[600,894],[848,894],[848,839]],deep,3);
+p('M1014 723H1050V839H1014',none,ink,2.8);
+line(434,672,434,713,white,7);line(434,672,434,713,ink,2.8);
+box(431,670,7,45,none,frame,1.8);
+frontfence(273,376.5,894);frontfence(376.5,480,894);
+box(473,894,14,138,'#c8bfab',ink,1.8);
+for(let y=901;y<1031;y+=18)line(473,y,487,y,sub,1);
+frontfence(480,535,1032);wall(535,655,1032);frontfence(655,778,1032);
+wall(778,893,1032);frontfence(893,1010,1032);wall(1010,1076,1032);
+label(724,462,'后部低体外伸 1 200（推测）',22,o,700);
+label(724,536,'二层主体投影',28,teal,700);label(724,572,'12 600 × 7 800',26,teal,500);
+label(693,690,'首层主体',29,ink,700);
+label(693,734,'室内不分间',22,sub);
+label(693,803,'五格推拉门',22,ink,500);
+label(484,752,'廊下',23,sub,600);label(484,785,'留空',23,sub);
+label(377,794,'落地柱',22,ink,500,'end');
+chain([[261,844],[283,787],[301,787]],ink,1.6);dot(261,844,4,white);
+label(420,874,'门廊横梁投影',22,ink,600);
+label(724,874,'阳台挑出 1 200',22,ink,600);
+label(937,778,'右侧短栏',21,ink);
+chain([[983,773],[1028,746],[1050,746]],sub,1.6);dot(1050,746,3.1,ink);
+label(736,960,'前院',26,sub);
+label(555,999,'人行门',21,ink,600);
+dim(434,1014,344,420,'12 600  主体面宽',teal,25);
+vdim(480,839,1120,1070,'7 800  进深（推测）',o,23);
+vdim(894,1032,1120,1088,'3 000',teal,22);
+line(849,894,1090,894,light,1,dash(4,6));
+dim(273,480,951,902,'车行门 4 500',teal,23);
+
+VILLA2D" in /home/hatch/workspace
+ succeeded in 0ms:
+codex
+平面里已画出车行门、转角矮墙和人行门的位置，也标了街角视向。背面按教材图 8-83 至 8-85 的处理暂画一层低体，外伸 1,200 毫米，背墙门窗先留待确认。
+exec
+/bin/bash -lc "cd /tmp/villa_review && cat >>plan.js <<'VILLA2D'
+
+dim(1483,1670,340,373,'3 600',teal,23);
+dim(1670,1904,340,373,'4 500',teal,23);
+dim(1904,2138,340,373,'4 500',teal,23);
+for(let x of [1483,1670,1904,2138])line(x,372,x,838,'#b7cdca',1,dash(5,7));
+box(1483,379,655,254.5,white,ink,2.8);
+box(1483,633.5,468,197.5,'#eef0ec',frame,2.2);
+box(1484,665,119,166,'url(#wall)',ink,1.4);
+box(1511,713,50,118,'url(#glass)',frame,3.5);
+line(1520,713,1520,831,frame,2);
+box(1603,665,348,166,white,ink,2);
+box(1670,674,234,157,'url(#glass)',frame,4);
+for(let i=1;i<5;i++)line(1670+i*46.8,676,1670+i*46.8,831,frame,5);
+for(let x of [1670,1857.2])slats([[x,673],[x+46.8,673],[x+46.8,831],[x,831]],22);
+box(1670,472,468,161,'url(#glass)',frame,3);
+box(1671,472,465,12,frame,none,1,opacity(.16));
+box(1904,529,234,104,white,ink,2);
+line(1716.8,530,2138,530,frame,5);
+line(1763.6,473,1763.6,633,frame,5);
+for(let x of [1810.4,1857.2])line(x,530,x,634,frame,5);
+line(1904,473,1904,634,frame,5);
+slats([[1670,472],[1717,472],[1717,633],[1670,633]],23);
+slats([[1904,472],[2079,472],[2079,529],[1904,529]],8);
+line(2128,474,2128,529,frame,4);
+box(1670,379,520,28.6,white,ink,2.8);box(1670,409,468,13,roof);
+rail([[1670,581.5],[1951,581.5],[1951,633.5],[1670,633.5]]);
+rail([[2138,581.5],[2180,581.5],[2180,633.5],[2138,633.5]]);
+p('M1275 831V633.5H1951V665H1301V831Z',white,ink,2.7);
+box(1301,665,650,6,frame,none,0,opacity(.11));
+for(let i=0;i<7;i++)box(1336+i*94,663,10,3.5,frame);
+for(let i=0;i<6;i++)box(1694+i*91,406,9,3.5,frame);
+figure(1397,831,88.4);
+line(1268,831,2320,831,deep,2.8);box(1268,833,1052,8,'url(#g)');
+label(1571,487,'左实墙',24,sub);label(1571,523,'二层',23,teal,700);
+label(1468,617,'门廊',22,ink,600);
+label(2023,594,'右实墙',22,sub);
+label(1790,708,'',23);
+label(2018,755,'首层',23,teal,700);
+label(1397,726,'1 700',21,o,700);
+function level(x,X,y,t){
+ line(x,y,X,y,teal,1.25);poly([[X-19,y-10],[X-6,y-10],[X-12.5,y]],teal,teal,1);
+ label(X-2,y-16,t,22,teal,700,'end')
+}
+level(2190,2320,379,'+8 700');
+level(2183,2320,633.5,'+3 800');
+level(2058,2320,831,'±0');
+vdim(665,831,1340,1305,'净高 3 200',teal,20,0);
+dim(1275,1951,905,842,'门廊外长 13 000',teal,24);
+label(2318,907,'室外铺面为 ±0',23,sub,400,'end');
+line(1268,938,2320,938,rule,1.65);
+subhead(1272,993,'C','侧向剖面示意');
+label(2319,993,'左为背面，右为临街正面',23,sub,400,'end');
+group('translate(1281 1232)');
+box(49,-198,177.5,111.5,'#eff3ef',ink,2.3);
+box(49,-86.5,176,86.5,white,ink,2.2);
+box(22,-86.5,27,86.5,ochre);box(22,-86.5,27,86.5,'url(#h)');
+p('M49 -86.5 H22V0H49',none,o,2.7,dash(6,5));
+line(49,-198,49,0,o,2.9,dash(6,5));
+box(225,-198,24,12.5,white,ink,2);
+box(225,-86.5,28,13.5,white,ink,2);
+line(251,-86.5,251,-110,frame,2.8);
+box(220,-160,6,73.5,glass,frame,1.5);box(219,-71,6,71,glass,frame,1.6);
+line(0,0,346,0,deep,2);
+line(321,-32,321,0,ink,6);figure(284,0,38.7);
+label(137,-128,'二层',21,ink,600);label(137,-34,'首层',21,ink,600);
+end();
+chain([[1315,1181],[1282,1148],[1282,1083],[1310,1083]],o,1.5);
+dot(1315,1181,3.8,o);
+label(1601,1069,'檐口',21,sub);chain([[1530,1042],[1550,1062],[1572,1062]],sub,1.5);
+label(1605,1133,'栏杆',21,sub);chain([[1532,1123],[1570,1126]],sub,1.5);
+label(1685,1067,'背面与右后侧均为推测',28,o,700,'start');
+label(1685,1115,'后墙随主体收口，一层低体向后伸出 1 200。',24,ink,400,'start');
+label(1685,1159,'背面门窗位置未知，暂不设洞口。',24,ink,400,'start');
+label(1685,1203,'阳台栏杆暂取高 1 000，檐口前挑 1 000。',24,ink,400,'start');
+line(80,1277,2320,1277,rule,1.8);
+function block(x,t,a,b,c){txt(x,1344,t,29,teal,700);for(let [i,q] of [a,b,c].entries())txt(x,1401+43*i,q,24,ink)}
+block(80,'图例与范围','实线表示可见轮廓与构件的位置。','青色虚线表示上方的二层及屋檐投影。','橙色虚线及斜纹表示背面推测范围。');
+line(735,1324,735,1517,rule,1.4);
+block(786,'尺寸推算','由梁顶 3 800 估算，檐顶约为梁顶高度的 2.3 倍。','面宽按约 7.4 个人高取 12 600。进深参照俯视图，','暂按面宽的 0.62 倍取 7 800，未计后部低体。');
+line(1610,1324,1610,1517,rule,1.4);
+block(1662,'灯具与植物','确认后优先从 Poly Haven 或 ambientCG','选用 CC0 路灯和树木。图中仅示意外形','和位置，未选定或导入具体组件。');
+savepage(2,'图据    8-52、8-91  体块与支承      /      8-83 至 8-85  背面推测      /      8-154、8-159  俯视关系','照片未标实测尺寸，图中标高与平面尺寸均为建议值。');
+
+VILLA2D" in /home/hatch/workspace
+ succeeded in 0ms:
+exec
+/bin/bash -lc 'cd /tmp/villa_review && cat base.js plan.js > sheet.js && node sheet.js && ./render villa-02.svg small2.png 0.625' in /home/hatch/workspace
+ succeeded in 669ms:
+codex
+两张图都已出稿。我正在检查标注是否挡住线条，以及平面、立面和人物比例能否对上。图上也注明了路灯和树木的 CC0 素材优先顺序，目前只画了位置和外形示意。
+exec
+/bin/bash -lc "cd /tmp/villa_review && cat > refine.js <<'EOF'
+const fs=require('fs')
+function amend(fn,pairs){
+ let f=fs.readFileSync(fn+'.js','utf8');
+ for(let [a,b] of pairs){if("'!f.includes(a)) console.error('"'absent',a);f=f.replace(a,b)}
+ fs.writeFileSync(fn+'.js',f)
+}
+amend('plan',[
+ [\"teal,19);\",\"teal,19,0);\"],
+ [\"20===21?sub:teal,19,0\",\"teal,19,33\"],
+ [\"vdim(1032,1115,1176\",\"vdim(1032,1115,1161\"],
+ [\"vdim(894,1032,1120,1088\",\"vdim(894,1032,1145,1088\"],
+ [\"line(849,894,1090\",\"line(849,894,1090\"],
+ [\"M197 1167L284 1102L324 1100M284 1102L293 1073\",\"M197 1167L310 1082M282 1088L310 1082L298 1107\"],
+ [\"label(1468,617,'门廊'\",\"label(1377,615,'门廊'\"],
+ [\"label(1790,708,'',23);\",\"\"],
+ [\"label(2018,755,'首层',23,teal,700);\",\"label(2116,758,'首层门窗',23,teal,700);chain([[1840,730],[1958,730],[1990,750],[2050,750]],teal,1.6);dot(1840,730,4,teal,white,1);\"],
+ [\"chain([[1315,1181],[1282,1148],[1282,1083],[1310,1083]],o,1.5);\",\"chain([[1315,1181],[1282,1151],[1282,1104]],o,1.5);label(1288,1089,'推测',21,o,700);\"],
+ [\"1 200（推测）\",\"1 200（推测）\"],
+ [\"'M434 615V425H1014V615H852 M434 615H540'\",\"'M434 480V425H1014V480 M1013 615H852 M434 615H540'\"],
+ [\"line(247,y,254,y,sub,1);\",\"line(247,y,254,y,sub,1);\"],
+ [\"label(693,690,'首层主体'\",\"label(693,690,'首层主体'\"],
+ [\"box(1484,665,119,166\",\"box(1484,665,119,166\"],
+ [\"box(1603,665,348,166,white,ink,2);\",\"box(1603,665,348,166,white,ink,2);box(1951,637,186,194,ochre,none,0,opacity(.46));p('M1951 638 H2138V830',none,o,1.7,dash(9,6));\"],
+ [\"label(1377,615,'门廊',22,ink,600);\",\"label(1377,615,'门廊',22,ink,600);label(2045,696,'后墙推测',20,o);\"],
+ [\"block(80,'图例与范围','实线表示可见轮廓与构件的位置。','青色虚线表示上方的二层及屋檐投影。','橙色虚线及斜纹表示背面推测范围。');\",\"txt(80,1344,'图例与范围',29,teal,700);line(82,1392,153,1392,ink,3.2);line(82,1436,153,1436,teal,3,dash(14,7));box(82,1468,71,20,ochre);box(82,1468,71,20,'url(#h)',o,2,dash(7,5));txt(184,1401,'可见的外轮廓、洞口及构件',24);txt(184,1444,'二层与屋檐在首层的投影',24);txt(184,1487,'背面推测范围，斜纹为低体外伸部分',24);\"],
+ [\"'由梁顶 3 800 估算，檐顶约为梁顶高度的 2.3 倍。','面宽按约 7.4 个人高取 12 600。进深参照俯视图，','暂按面宽的 0.62 倍取 7 800，未计后部低体。'\",\"'据图 8-165 的层线，檐顶高度暂按梁顶的 2.3 倍估算。','面宽按约 7.4 倍人高取 12 600。参照图 8-154、8-159，','进深暂取面宽的 0.62 倍，约 7 800，另加后部低体。'\"],
+ [\"'选用 CC0 路灯和树木。图中仅示意外形','和位置，未选定或导入具体组件。'\",\"'选用 CC0 路灯和树木组件。图中仅示意','外形和位置，尚未选定或导入组件。'\"]
+]);
+amend('street',[
+ [\"el(406,537,22,3\",\"el(406,527,22,3\"],
+ [\"figure(406,535,115)\",\"figure(406,525,115)\"],
+ [\"[[405,542],[439,619]\",\"[[405,532],[439,619]\"],
+ [\"'左竖格栅旁为四扇玻璃门，上设亮窗。'\",\"'左侧竖向格栅旁设四扇玻璃门及上亮窗。'\"],
+ [\"'梁下留空，车行门退在梁下。'\",\"'梁下留出车行通道，净高约 3 200。'\"],
+ [\"'双扇竖杆车行门接转角矮墙。'\",\"'双扇竖杆车行门宽约 4 500，接转角矮墙。'\"],
+ [\"'按教材第 239 页提示，以人物模型作参照。'\",\"'教材第 239 页建议用默认人物模型估算尺度。'\"],
+ [\"'照片中人物头脚难辨，图中另绘 1 700 高人形，'\",\"'照片中人物头脚难辨，另绘身高 1 700 的人形，'\"],
+ [\"'梁底净高约 3 200，梁顶约 3 800。'\",\"'梁底净高约 3 200，梁顶约 3 800，梁高约 600。'\"]
+])
+EOF
+node refine.js" in /home/hatch/workspace
+ succeeded in 53ms:
+exec
+/bin/bash -lc 'cd /tmp/villa_review && cat base.js plan.js > sheet.js && node sheet.js && ./render villa-02.svg small2.png 0.8' in /home/hatch/workspace
+ succeeded in 709ms:
+exec
+/bin/bash -lc 'cd /tmp/villa_review && cat base.js street.js > sheet.js && node sheet.js && ./render villa-01.svg small1.png 0.8' in /home/hatch/workspace
+ succeeded in 796ms:
+exec
+/bin/bash -lc "cd /tmp/villa_review && sed -i -e \"s/2116,758,'首层门窗'/2052,784,'首层门窗'/;s/\\[1958,730\\],\\[1990,750\\],\\[2050,750\\]/[1945,730],[1970,776],[1993,776]/\" plan.js
+sed -i -e \"s/左端宽柱落地，横梁接阳台板前沿。/左柱宽约 500，横梁接阳台板前沿。/;s/正面依次为人行门、墙垛和栅栏。/正面人行门与栅栏间设约 1 400 高矮墙。/;s/球形灯头沿两条街道重复布置。/球形路灯暂取高 4 000，左四盏、前两盏。/;s/暂按左侧四盏、正面两盏及三处树冠。/三处树木暂按高 3 000 至 4 500 示意。/\" street.js
+cat > export.sh <<'EOF'
+set -eu
+target=/home/hatch/workspace/su-modeling/villa
+for i in 1 2;do
+ if [ \""'$i" -eq 1 ];then src=street;else src=plan;fi
+ cat base.js "$src.js" > sheet.js
+ node sheet.js
+ stem=villa-0$i
+ ./render "$stem.svg" "$stem.png" 1.5
+ cp "$stem.svg" "$stem.png" "$target/"
+ gm identify "$target/$stem.png"
+ gm convert "$target/$stem.png" -resize 1440x "proof$i.png"
+done
+ls -lh "$target"
+EOF
+bash export.sh' in /home/hatch/workspace
+ succeeded in 7536ms:
+/home/hatch/workspace/su-modeling/villa/villa-01.png PNG 3600x2475+0+0 DirectClass 8-bit 1.4Mi 0.000u 0m:0.000001s
+/home/hatch/workspace/su-modeling/villa/villa-02.png PNG 3600x2475+0+0 DirectClass 8-bit 739.0Ki 0.000u 0m:0.000001s
+total 2.5M
+-rw-rw---- 1 root root  79K Dec 23 03:42 sketch-log.txt
+-rw-rw---- 1 root root    0 Dec 23 03:33 sketch-result.txt
+-rw-rw---- 1 root root 1.4M Dec 23 03:43 villa-01.png
+-rw-rw---- 1 root root 239K Dec 23 03:43 villa-01.svg
+-rw-rw---- 1 root root 739K Dec 23 03:43 villa-02.png
+-rw-rw---- 1 root root  77K Dec 23 03:43 villa-02.svg
+
+codex
+已完成两张结构确认草图，保存至 `~/workspace/su-modeling/villa/`。**目前仅完成二维草图，尚未建模。**
+
+### 01　街角透视与构件
+
+![别墅结构透视草图](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.png)
+
+[下载高清 PNG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.png) · [下载矢量 SVG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.svg)
+
+### 02　平面、立面与背面推测
+
+![别墅平面和立面草图](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.png)
+
+[下载高清 PNG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.png) · [下载矢量 SVG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.svg)
+
+### 建议确认的尺寸
+
+| 项目 | 建议值 |
+|---|---:|
+| 人物参照身高 | 1,700 mm |
+| 主体层数 | 2 层 |
+| 主体面宽 × 进深 | 12,600 × 7,800 mm |
+| 建筑总高 | 8,700 mm |
+| 悬挑屋顶板出挑 | 1,000 mm |
+| 门廊净高 | 3,200 mm |
+| 车行大门宽度 | 4,500 mm |
+| 阳台栏杆高度 | 1,000 mm |
+
+**估算依据**：教材扫描图中人物轮廓不够清晰，因此假设人物身高为 1,700 mm，结合大门、门廊及建筑层线的相对比例推算。背面采用橙色虚线标明推测范围，暂设一层低体向后伸出 1,200 mm。
+
+路灯和树木待确认后优先选用 Poly Haven、ambientCG 的 CC0 组件。
+
+**请确认以上两张草图及建议尺寸是否可以作为建模依据。** 如需调整，我会先修改草图，再等你确认。
+tokens used
+122,648
+已完成两张结构确认草图，保存至 `~/workspace/su-modeling/villa/`。**目前仅完成二维草图，尚未建模。**
+
+### 01　街角透视与构件
+
+![别墅结构透视草图](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.png)
+
+[下载高清 PNG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.png) · [下载矢量 SVG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.svg)
+
+### 02　平面、立面与背面推测
+
+![别墅平面和立面草图](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.png)
+
+[下载高清 PNG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.png) · [下载矢量 SVG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.svg)
+
+### 建议确认的尺寸
+
+| 项目 | 建议值 |
+|---|---:|
+| 人物参照身高 | 1,700 mm |
+| 主体层数 | 2 层 |
+| 主体面宽 × 进深 | 12,600 × 7,800 mm |
+| 建筑总高 | 8,700 mm |
+| 悬挑屋顶板出挑 | 1,000 mm |
+| 门廊净高 | 3,200 mm |
+| 车行大门宽度 | 4,500 mm |
+| 阳台栏杆高度 | 1,000 mm |
+
+**估算依据**：教材扫描图中人物轮廓不够清晰，因此假设人物身高为 1,700 mm，结合大门、门廊及建筑层线的相对比例推算。背面采用橙色虚线标明推测范围，暂设一层低体向后伸出 1,200 mm。
+
+路灯和树木待确认后优先选用 Poly Haven、ambientCG 的 CC0 组件。
+
+**请确认以上两张草图及建议尺寸是否可以作为建模依据。** 如需调整，我会先修改草图，再等你确认。

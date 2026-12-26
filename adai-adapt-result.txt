@@ -1,0 +1,34 @@
+离线版已改编完成，自查通过。**指定安装目录为只读，尚未完成安装。**
+
+- [下载完整技能包](sandbox:/home/hatch/workspace/custom-skills/professional-sketchup-modeling-offline.zip)
+- [查看 SKILL.md](sandbox:/home/hatch/workspace/custom-skills/professional-sketchup-modeling-offline/SKILL.md)
+- [查看全部 25 个文件的改动清单](sandbox:/home/hatch/workspace/custom-skills/professional-sketchup-modeling-offline/CHANGES.md)
+
+### 改编结果
+
+| 要求 | 状态 |
+|---|---|
+| 六阶段流程及看图纠错 | ✅ 保留 |
+| 照片建模、立面复核、构件层级 | ✅ 保留并改编 |
+| 古建专项 | ✅ 移除 |
+| 原版 MCP 工具调用 | ✅ 全文扫描零残留 |
+| SAIE 离线执行 | ✅ 五个命令均已实测 |
+| 先画草图、等待明确确认 | ✅ 写入强制规则 |
+| CPAL 许可证及 ADAI 老王署名 | ✅ 原样保留并注明改编来源 |
+| 中文入口及 frontmatter | ✅ 官方技能校验器通过 |
+
+### 文件变更
+
+重写 `SKILL.md`、`agents/openai.yaml`，改编 19 份参考文档，新增 `references/saie-offline.md` 和 `CHANGES.md`，原样复制 `LICENSE`、`NOTICE`。原项目未修改。
+
+### 安装
+
+成品已放在 `~/workspace/custom-skills/professional-sketchup-modeling-offline`。
+
+本会话写入 `~/.codex/skills` 时返回 `Read-only file system`。在有写入权限的终端执行以下命令即可完成安装：
+
+```bash
+cp -R ~/workspace/custom-skills/professional-sketchup-modeling-offline ~/.codex/skills/
+```
+
+安装后可通过 `$professional-sketchup-modeling-offline` 调用。

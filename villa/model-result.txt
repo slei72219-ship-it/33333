@@ -1,0 +1,34 @@
+已按确认草图完成 **SAIE 六阶段离线建模**，各阶段均已出图自查、纠错，并保留可回退版本。最终 SKP 已回读验证通过。
+
+### 成果预览
+
+![街角别墅材质预览](sandbox:/home/hatch/workspace/su-modeling/villa/Villa-8165.png)
+
+### 交付文件
+
+- [可编辑 SketchUp 模型（SKP）](sandbox:/home/hatch/workspace/su-modeling/villa/Villa-8165.skp)
+- [完整交付包（含六阶段模型、贴图、预览及源方案）](sandbox:/home/hatch/workspace/su-modeling/villa/Villa-8165-package.zip)
+- [六阶段建模与回读复核报告（PDF）](sandbox:/home/hatch/workspace/su-modeling/villa/Villa-8165-review.pdf)
+- [街角原始预览](sandbox:/home/hatch/workspace/su-modeling/villa/final-street.png) · [正立面](sandbox:/home/hatch/workspace/su-modeling/villa/final-front.png) · [鸟瞰图](sandbox:/home/hatch/workspace/su-modeling/villa/final-site.png) · [首层剖切](sandbox:/home/hatch/workspace/su-modeling/villa/final-plan.png)
+
+### 尺寸回读验证
+
+| 项目 | SKP 回读值 | 结果 |
+|---|---:|---|
+| 主体面宽 × 进深 | 12,600 × 7,800 mm | 通过 |
+| 建筑总高 | 8,700 mm | 通过 |
+| 屋顶板出挑 | 1,000 mm | 通过 |
+| 门廊净高 | 3,200 mm | 通过 |
+| 车行大门洞宽 | 4,500 mm | 通过 |
+| 阳台栏杆高 | 1,000 mm | 通过 |
+
+模型包含 **59,934 个面、593 个组件实例、87 个群组、22 种材质、8 个场景**。构建检查未报告重面、重复实例或未闭合几何。
+
+### 补充说明
+
+- 白墙、砖墙、深灰金属格栅和半透明玻璃均已写入模型，6 张贴图已内嵌并核验。
+- Poly Haven、ambientCG 素材接口下载失败，因此采用本地生成贴图，并仿建了 6 盏球形路灯和 3 株立体乔木。
+- 背面按草图推测，一层低体后伸 1,200 mm，后墙未开窗。
+- 已完成离线回读和预览检查，尚未在 SketchUp 桌面版重开验证。
+
+全部文件保存在 `~/workspace/su-modeling/villa/`。

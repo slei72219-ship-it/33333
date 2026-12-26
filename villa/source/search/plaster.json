@@ -1,0 +1,7 @@
+{
+  "error": "Asset search failed across requested source(s): {'polyhaven': '<urlopen error [Errno 1] Operation not permitted>', 'ambientcg': '<urlopen error [Errno 1] Operation not permitted>'}",
+  "source_errors": {
+    "polyhaven": "<urlopen error [Errno 1] Operation not permitted>",
+    "ambientcg": "<urlopen error [Errno 1] Operation not permitted>"
+  }
+}

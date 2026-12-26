@@ -1,0 +1,32 @@
+已完成两张结构确认草图，保存至 `~/workspace/su-modeling/villa/`。**目前仅完成二维草图，尚未建模。**
+
+### 01　街角透视与构件
+
+![别墅结构透视草图](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.png)
+
+[下载高清 PNG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.png) · [下载矢量 SVG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-01.svg)
+
+### 02　平面、立面与背面推测
+
+![别墅平面和立面草图](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.png)
+
+[下载高清 PNG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.png) · [下载矢量 SVG](sandbox:/home/hatch/workspace/su-modeling/villa/villa-02.svg)
+
+### 建议确认的尺寸
+
+| 项目 | 建议值 |
+|---|---:|
+| 人物参照身高 | 1,700 mm |
+| 主体层数 | 2 层 |
+| 主体面宽 × 进深 | 12,600 × 7,800 mm |
+| 建筑总高 | 8,700 mm |
+| 悬挑屋顶板出挑 | 1,000 mm |
+| 门廊净高 | 3,200 mm |
+| 车行大门宽度 | 4,500 mm |
+| 阳台栏杆高度 | 1,000 mm |
+
+**估算依据**：教材扫描图中人物轮廓不够清晰，因此假设人物身高为 1,700 mm，结合大门、门廊及建筑层线的相对比例推算。背面采用橙色虚线标明推测范围，暂设一层低体向后伸出 1,200 mm。
+
+路灯和树木待确认后优先选用 Poly Haven、ambientCG 的 CC0 组件。
+
+**请确认以上两张草图及建议尺寸是否可以作为建模依据。** 如需调整，我会先修改草图，再等你确认。
